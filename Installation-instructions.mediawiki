@@ -19,14 +19,14 @@ Now build the RPM:
  cd StratoSource
  ./buildrpm.sh
 
-When complete you will have a StratoSource-''version''-noarch.rpm
+When complete you will have a StratoSource-<''version''>-noarch.rpm
 Follow instructions in the next section to continue.
 
 ====From RPM====
 
-With the StratoSource RPM you either downloaded or built (your version number will differ):
+With the StratoSource RPM you either downloaded or built:
 
- yum install StratoSource-1.0.0-1-noarch.rpm
+ yum install StratoSource-<version>-noarch.rpm
 
 The rpm installation script will perform the following actions:
 # Install all missing dependencies (see ''specs/stratosource.spec.template'' for list)
