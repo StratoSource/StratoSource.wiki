@@ -29,7 +29,7 @@ Strato'''Source''' is made up out of 3 major subsystems:
 ** Changes can then be associated with stories 
 ** Stories can be created locally or optionally imported from [http://www.RallyDev.com Rally]
 ** Link integration with [http://hjemli.net/git/cgit/about/ cgit] is provided to see diffs on individual files
- 
+.
 
 ===Strato'''Source''' Architecture===
 
