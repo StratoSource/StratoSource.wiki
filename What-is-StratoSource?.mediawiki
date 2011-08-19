@@ -13,6 +13,7 @@ Strato'''Source''' is a backup and change tracking tool for Force.com Projects. 
 ** A single link is sent around with the full Manifest of what any given release includes
 
 
+
 ==How does it work?==
 
 Strato'''Source''' is made up out of 3 major subsystems:
@@ -41,7 +42,10 @@ Strato'''Source''' is geared towards:
 * Force.com developers
 * Environment managers
 
+
 Strato'''Source''' is designed to be a "bolt on" type system, which does not interfere with your current processes, but simple adds tracking and release management into your workflow.
+
+
 
 ==What is with the name?==
 
