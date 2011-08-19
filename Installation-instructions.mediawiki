@@ -60,7 +60,7 @@ The default installation of StratoSource by the RPM installer and database setup
 
 * Web access.  By default web traffic is accepted from any source.
 * Database lockdown.  Since '''yum''' will install a MySQL database if required it will be insecure by default.  This means the MySQL '''''root user will not have a password'''''.  This is necessary for the initial database setup, but afterwards you are free to set a ''root'' password and administer as needed.
-* Authentication.  There is no default authentication, so anybody with access to the URL is allowed in.  However, Kerberos is supported.  See the [[#Kerberos]] section for details.
+* Authentication.  There is no default authentication, so anybody with access to the URL is allowed in.  However, Kerberos is supported.  See the Kerberos section for details.
 
 ==Kerberos==
 The Django framework on which StratoSource is built supports [http://web.mit.edu/kerberos/ Kerberos] authentication.  If your organization uses Kerberos you are in luck.  Configuration is simple.
