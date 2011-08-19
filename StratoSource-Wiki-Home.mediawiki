@@ -2,7 +2,7 @@ Welcome to the StratusSource wiki!
 
 Please visit any of the following sections
 
-* [[What is StratoSource]]?
+* [[What is StratoSource?]]
 ** What does it do?
 ** Who is this for?
 ** What is with the name?
