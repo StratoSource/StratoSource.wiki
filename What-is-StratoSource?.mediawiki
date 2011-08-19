@@ -16,7 +16,7 @@ Strato'''Source''' is a backup and change tracking tool for Force.com Projects. 
 
 ==How does it work?==
 
-Strato'''Source''' is made up out of 3 major subsystems:
+Strato'''Source''' is made up of 3 major subsystems:
 
 # CRON jobs that snapshot your Force.com instances
 #* Each job runs on some regular interval
