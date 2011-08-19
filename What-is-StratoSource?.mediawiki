@@ -1,6 +1,6 @@
 ==What does it do?==
 
-StratoSource is a backup and change tracking tool for Force.com Projects. It is designed to help fill the void in Cloud based development environments where multiple people are working in close proximity in the cloud. It:
+Strato'''Source''' is a backup and change tracking tool for Force.com Projects. It is designed to help fill the void in Cloud based development environments where multiple people are working in close proximity in the cloud. It:
 
 * Backs up the environment configuration
 * Tracks what changed
@@ -15,7 +15,7 @@ StratoSource is a backup and change tracking tool for Force.com Projects. It is 
 
 ==How does it work?==
 
-StratoSource is made up out of 3 major subsystems:
+Strato'''Source''' is made up out of 3 major subsystems:
 
 # CRON jobs that snapshot your Force.com instances:
 ** Each job runs on some regular interval.
@@ -29,23 +29,23 @@ StratoSource is made up out of 3 major subsystems:
 ** Stories can be created locally or optionally imported from [http://www.RallyDev.com Rally]
 ** Link integration with [http://hjemli.net/git/cgit/about/ cgit] is provided to see diffs on individual files
 
-[[images/StratoSourceArch.png|frame]]
-StratoSource Architecture
+[[images/Strato'''Source'''Arch.png|frame]]
+Strato'''Source''' Architecture
 
 
 ==Who is this for?==
 
-StratoSource is geared towards:
+Strato'''Source''' is geared towards:
 
 * SalesForce administrators
 * Force.com developers
 * Environment managers
 
-StratoSource is designed to be a "bolt on" type system, which does not interfere with your current processes, but simple adds tracking and release management into your workflow.
+Strato'''Source''' is designed to be a "bolt on" type system, which does not interfere with your current processes, but simple adds tracking and release management into your workflow.
 
 ==What is with the name?==
 
-Stratosource started as a bridge building initiative by a couple of Force.com developers inside of [http://www.redhat.com Red Hat]. Due to the continued increase of complexity in their main SalesForce instance, it was getting harder and harder to track changes and figure out what should and should not be in a release.
+Strato'''Source''' started as a bridge building initiative by a couple of Force.com developers inside of [http://www.redhat.com Red Hat]. Due to the continued increase of complexity in their main SalesForce instance, it was getting harder and harder to track changes and figure out what should and should not be in a release.
 
 A rapid prototype was thrown together to help manage this problem, it was dubbed Collab Source - which eventually changed to "CollabSRC". The tool quickly took on a life of it's own a other groups inside the company, facing the same problem, adopted to the tool as well. Being asked to present the tool at DreamForce 2011, a decision was made by management that, in the typical "[http://www.redhat.com/ Red Hat] Way", it was appropriate to open source the tool.
 
