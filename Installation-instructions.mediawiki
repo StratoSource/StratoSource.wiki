@@ -2,18 +2,35 @@
 
 StratoSource has been developed, tested, and implemented on Fedora Linux.  The current distribution requires Fedora 15 or higher.
 
-
 ==Installing the RPM==
 
 ====From Source====
 
 Check out the source from github with the following:
+ git clone git@github.com:StratoSource/StratoSource.git
 
-: <tt>git clone git@github.com:StratoSource/StratoSource.git</tt>
+Now build the RPM:
+
+ cd StratoSource
+ ./buildrpm.sh
+
+When complete you will have a StratoSource-''version''-noarch.rpm
+Follow instructions in the next section to continue.
 
 ====From RPM====
 
-==Installing the Database==
+With the StratoSource RPM you either downloaded or built:
+
+ rpm -i StratoSource-''version''-noarch.rpm
+
+The rpm installation script will perform the following actions:
+# Install all missing dependencies (see ''specs/stratosource.spec.template'' for list)
+# Configure apache for Django by appending to ''/etc/httpd/conf/httpd.conf''
+# Create an optimized ''my.cnf'' in /etc for MySQL performance
+# Create ''memcached'' in ''/etc/sysconfig'' to configure the caching service.
+# Create ''django.wsgi'' in ''/usr/django'' for the native Apache/Python gateway.
+
+==Setting up the Database==
 
 
 ==Setup a Force.com® instance==
