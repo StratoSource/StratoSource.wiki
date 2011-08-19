@@ -4,6 +4,7 @@ Please visit any of the following sections
 
 * [[What is StratoSource?]]
 ** What does it do?
+** How does it work?
 ** Who is this for?
 ** What is with the name?
 * [[Installation Instructions]]
