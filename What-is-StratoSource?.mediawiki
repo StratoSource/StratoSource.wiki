@@ -36,7 +36,7 @@ Strato'''Source''' is made up out of 3 major subsystems:
 
 ==Who is this for?==
 
-Strato'''Source''' is designed to be a "bolt on" type system, which does not interfere with your current processes, but simple adds tracking and release management into your workflow.
+Strato'''Source''' is designed to be a "bolt on" type system. It does not interfere with your current processes or systems. It simply adds tracking and release management into your existing workflow.
 
 It is geared towards:
 
