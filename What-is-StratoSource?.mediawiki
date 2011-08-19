@@ -1,4 +1,4 @@
-===What does it do?===
+==What does it do?==
 
 StratoSource is a backup and change tracking tool for Force.com Projects. It is designed to help fill the void in Cloud based development environments where multiple people are working in close proximity in the cloud. It:
 
@@ -12,7 +12,7 @@ StratoSource is a backup and change tracking tool for Force.com Projects. It is 
 ** Releases has an area to add notes or instructions
 ** A single link is sent around with the full Manifest of what any given release includes
 
-===How does it work?===
+==How does it work?==
 
 StratoSource is made up out of 3 major subsystems:
 
@@ -32,8 +32,8 @@ StratoSource is made up out of 3 major subsystems:
 StratoSource Architecture
 
 
-===Who is this for?===
+==Who is this for?==
 
 
 
-===What is with the name?===
+==What is with the name?==
