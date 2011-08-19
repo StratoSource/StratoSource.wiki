@@ -48,7 +48,7 @@ It is geared towards:
 
 ==What is with the name?==
 
-Strato'''Source''' started as a bridge building initiative by a couple of Force.com developers inside of [http://www.redhat.com Red Hat]. Due to the continued increase of complexity in their main SalesForce instance, it was getting harder and harder to track changes and figure out what should and should not be in a release.
+Strato'''Source''' started as a bridge building initiative by a couple of Force.com developers inside of [http://www.redhat.com Red Hat]. Due to the continued increase in complexity of their SalesForce instance, it was getting harder and harder to track changes and figure out what should and should not be in a release.
 
 A rapid prototype was thrown together to help manage this problem, it was dubbed Collab Source - which eventually changed to "CollabSRC". The tool quickly took on a life of it's own a other groups inside the company, facing the same problem, adopted to the tool as well. Being asked to present the tool at DreamForce 2011, a decision was made by management that, in the typical "[http://www.redhat.com/ Red Hat] Way", it was appropriate to open source the tool.
 
