@@ -13,4 +13,4 @@ Please visit any of the following sections
 ** Setup a Force.com® instance
 ** Setup Rally® integration
 * [[Feature Road Map]]
-* [[How can I contribute]]?
+* [[How can I contribute?]]
