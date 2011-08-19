@@ -50,10 +50,10 @@ It is geared towards:
 
 Strato'''Source''' started as a bridge building initiative by a couple of Force.com developers inside of [http://www.redhat.com Red Hat]. Due to the continued increase in complexity of their SalesForce instance, it was getting harder and harder to track changes and figure out what should and should not be in a release.
 
-A rapid prototype was thrown together to help manage this problem. It was dubbed Collab-Source, eventually changing to "CollabSRC" for ease of use. The tool quickly took on a life of it's own as other groups inside the company, facing the same problem, adopted to the tool as well. 
+A rapid prototype was thrown together to help manage this problem. The tool quickly took on a life of it's own as other groups inside the company, facing the same problem, adopted to the tool as well. 
 
 The developers got asked to present the tool at DreamForce 2011 as part of a introduction to GIT session. A decision was made by management that in the typical "[http://www.redhat.com/ Red Hat] Way", it was appropriate to open source the tool.
 
-Legal requested a couple of names be chosen to vet for availability. Due to CollabSRC's goal of backing up the "Cloud", one of the names the developers came up with was "Stratus Source" (named after Stratus clouds). Unfortunately the developer that sent that name to legal, mistyped it as "Strato"Source. Well that is what Legal approved, and ultimately what sticked. 
+Legal requested a couple of names be chosen to vet for availability. Due to the goal of backing up the "Cloud", one of the names the developers came up with was "Stratus Source" (named after Stratus clouds). Unfortunately the developer that sent that name to legal, mistyped it as "Strato"Source. Well that is what Legal approved, and ultimately what sticked. 
 
 That is how the name ended up sounding more like "StratoSaurus" than Stratus Clouds.
