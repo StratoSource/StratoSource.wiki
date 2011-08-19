@@ -1,13 +1,22 @@
 ===Operating System Prerequisites===
 
-
-===Installing the RPM===
-
-
-===Installing the Database===
+StratoSource has been developed, tested, and implemented on Fedora Linux.  The current distribution requires Fedora 15 or higher.
 
 
-===Setup a Force.com® instance===
+==Installing the RPM==
+
+====From Source====
+
+Check out the source from github with the following:
+
+: <tt>git clone git@github.com:StratoSource/StratoSource.git</tt>
+
+====From RPM====
+
+==Installing the Database==
 
 
-===Setup Rally® integration===
+==Setup a Force.com® instance==
+
+
+==Setup Rally® integration==
