@@ -2,7 +2,7 @@ StratoSource is a
 
 ===What does it do===
 
-[[StratoSourceArch.png|frame|StratoSource Architecture]]
+[[StratoSourceArch.png|thumb|200px|StratoSource Architecture]]
 
 ===Who is this for?===
 
