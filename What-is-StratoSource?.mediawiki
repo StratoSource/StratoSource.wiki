@@ -1,10 +1,12 @@
+===What does it do?===
+
 StratoSource is a backup and change tracking tool for Force.com Projects. It is designed to help fill the void in Cloud based development environments where multiple people are working in close proximity in the cloud. It:
 
 * Backs up the environment configuration
 * Tracks what changed
 ** Intelligent tracking "understands" Force.com XML files and correctly identifies fields, classes, triggers etc. as created, updated and deleted
 ** Presents it in an easily readable human-friendly list
-* Imports development stories from RallyDev.com (optional)
+* Imports development stories from [[Rally|RallyDev.com]] (optional)
 * Allows a development team to tag and track which changes go with which stories
 ** Stories can be combined to form releases
 ** Releases has an area to add notes or instructions
@@ -16,6 +18,7 @@ StratoSource is made up out of 3 major subsystems:
 
 # The recurring backup CRON jobs that snapshot your Force.com instance on some regular interval
 # The change detection subsystem that runs after each backup that calculates what has changed since the last snapshot.
+# A Django based Web UI presents the changes to a user who can associate them with stories created locally or imported from [[Rally|RallyDev.com]]
 
 [[StratoSourceArch.png|frame]]
 StratoSource Architecture
