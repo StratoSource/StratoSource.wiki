@@ -9,6 +9,8 @@ Recommended minimum configuration:
 
 ==Installing the RPM==
 
+'''Note''': These instructions assume an intermediate level of Linux shell and administrative knowledge.
+
 ====From Source====
 
 Check out the source from github with the following:
@@ -37,6 +39,7 @@ The rpm installation script will perform the following actions:
 # Restart the memcached, httpd, and mysqld services.
 
 StratoSource will now be installed under ''/usr/django''
+Test your installation by opening a browser to ''http://localhost'' or the ''machine name''.  You should see the StratoSource main menu page.
 
 ==Setting up the Database==
 
@@ -51,11 +54,9 @@ The script creates a ''stratosource'' user with a simple password, which is used
 
 ==Setup a Force.com® instance==
 
-
 ==Setup Rally® integration==
 
 ==Security==
-
 The default installation of StratoSource by the RPM installer and database setup script are not to be interpreted as anything near secure.  Any security required by your team or organization is your responsibility.  These items include:
 
 * Web access.  By default web traffic is accepted from any source.
@@ -65,5 +66,9 @@ The default installation of StratoSource by the RPM installer and database setup
 ==Kerberos==
 The Django framework on which StratoSource is built supports [http://web.mit.edu/kerberos/ Kerberos] authentication.  If your organization uses Kerberos you are in luck.  Configuration is simple.
 
-Use the sample Kerberos configuration file in ''/usr/django/resources/krb5.conf'' as a starting point.  Copy this file into ''/etc'' and edit as necessary to support your organization.
+Use the sample Kerberos configuration file in ''/usr/django/resources/krb5.conf'' as a starting point.  Copy this file into ''/etc'' and edit as necessary to support your organization.  Then restart apache with:
+
+ sudo service httpd restart
+
+
 
