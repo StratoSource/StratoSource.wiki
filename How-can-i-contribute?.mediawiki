@@ -1,1 +1,14 @@
-Easy... just do some stuff.
+Open-sourcing StratoSource was done specifically to allow people to use and ultimately contribute to it. We are always looking for:
+
+* Patches / Bugs
+** If you find bugs and fix them, please submit them as a patch
+** If you find a bug and can't fix it, please file an issue
+* Ideas
+** Do you have a killer feature that you think would make a big difference?
+*** Let us know by filing a low priority issue with a subject FEATURE REQUEST: <Your Subject>
+** Suggestions on how to do things better
+*** Let us know by filing a low priority issue with a subject ENHANCEMENT: <Your Subject>
+* Encouragement
+** If you use StratoSource and love it, please send us your story.
+** If you tried it and hated it, please send your email to /dev/null
+* Anything not covered above...
