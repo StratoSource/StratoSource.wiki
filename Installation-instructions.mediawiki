@@ -53,3 +53,17 @@ The script creates a ''stratosource'' user with a simple password, which is used
 
 
 ==Setup Rally® integration==
+
+==Security==
+
+The default installation of StratoSource by the RPM installer and database setup script are not to be interpreted as anything near secure.  Any security required by your team or organization is your responsibility.  These items include:
+
+* Web access.  By default web traffic is accepted from any source.
+* Database lockdown.  Since '''yum''' will install a MySQL database if required it will be insecure by default.  This means the MySQL '''''root user will not have a password'''''.  This is necessary for the initial database setup, but afterwards you are free to set a ''root'' password and administer as needed.
+* Authentication.  There is no default authentication, so anybody with access to the URL is allowed in.  However, Kerberos is supported.  See the [[#Kerberos]] section for details.
+
+==Kerberos==
+The Django framework on which StratoSource is built supports [http://web.mit.edu/kerberos/ Kerberos] authentication.  If your organization uses Kerberos you are in luck.  Configuration is simple.
+
+Use the sample Kerberos configuration file in ''/usr/django/resources/krb5.conf'' as a starting point.  Copy this file into ''/etc'' and edit as necessary to support your organization.
+
