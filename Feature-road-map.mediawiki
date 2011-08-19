@@ -1,7 +1,21 @@
-===Current Features In Development===
+==Current Features In Development==
 
+* Deployment of Releases directly from StratoSource
 
-===Planned Features===
+==Planned Features==
 
+* Updating Stories in Rally with files tagged
+* Updating Stories when code is released
+* Nightly test deployment of scheduled releases
+** Running of unit tests and providing coverage %s
+** Detect and alert of any errors
 
-===Future Feature Ideas===
+==Future Feature Ideas==
+
+* Deploy previous version (revert) of a file
+* Track releases across environments (auto tagging to stories across branches)
+* Comparing environments
+* Define branch relationships (Dev -> QA -> Production)
+* Mark "downstream" files that match released
+* Data backup as part of environment snapshots
+* Better handling of Translation change detection
