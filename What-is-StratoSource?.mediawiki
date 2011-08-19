@@ -22,13 +22,18 @@ StratoSource is made up out of 3 major subsystems:
 # A change detection subsystem:
 ** Runs after each backup.
 ** Calculates what has changed since the last snapshot.
-# A Web UI presents the changes to a user who can associate them with stories created locally or optionally imported from [http://www.RallyDev.com Rally]
+# A Web UI
+** It presents the changes to a user in a grouped list view
+** Changes can then be associated with stories 
+** Stories can be created locally or optionally imported from [http://www.RallyDev.com Rally]
+** Link integration with [http://hjemli.net/git/cgit/about/ cgit] is provided to see diffs on individual files
 
 [[images/StratoSourceArch.png|frame]]
 StratoSource Architecture
 
 
-
 ===Who is this for?===
+
+
 
 ===What is with the name?===
