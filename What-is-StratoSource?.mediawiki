@@ -18,18 +18,17 @@ Strato'''Source''' is a backup and change tracking tool for Force.com Projects. 
 
 Strato'''Source''' is made up out of 3 major subsystems:
 
-# CRON jobs that snapshot your Force.com instances:
+* CRON jobs that snapshot your Force.com instances:
 ** Each job runs on some regular interval.
 ** Snapshots are checked into a [http://git-scm.com/ GIT] Repository.
-# A change detection subsystem:
+* A change detection subsystem:
 ** Runs after each backup.
 ** Calculates what has changed since the last snapshot.
-# A Web UI
+* A Web UI
 ** It presents the changes to a user in a grouped list view
 ** Changes can then be associated with stories 
 ** Stories can be created locally or optionally imported from [http://www.RallyDev.com Rally]
 ** Link integration with [http://hjemli.net/git/cgit/about/ cgit] is provided to see diffs on individual files
-.
 
 ===Strato'''Source''' Architecture===
 
