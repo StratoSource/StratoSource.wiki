@@ -36,14 +36,13 @@ Strato'''Source''' is made up out of 3 major subsystems:
 
 ==Who is this for?==
 
-Strato'''Source''' is geared towards:
+Strato'''Source''' is designed to be a "bolt on" type system, which does not interfere with your current processes, but simple adds tracking and release management into your workflow.
+
+It is geared towards:
 
 * SalesForce administrators
 * Force.com developers
 * Environment managers
-
-
-Strato'''Source''' is designed to be a "bolt on" type system, which does not interfere with your current processes, but simple adds tracking and release management into your workflow.
 
 
 
