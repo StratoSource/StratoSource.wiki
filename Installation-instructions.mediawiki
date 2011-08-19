@@ -39,6 +39,7 @@ The rpm installation script will perform the following actions:
 StratoSource will now be installed under ''/usr/django''
 
 ==Setting up the Database==
+
 To configure the MySQL database the '''first time''':
 
  cd /usr/django
