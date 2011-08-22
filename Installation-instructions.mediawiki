@@ -98,6 +98,32 @@ You now have a repository setup and ready to get used. Proceed to the "Creating 
 
 ===Creating a Branch===
 
+'''NOTE''' - In order to setup a branch, you will need to have username and password of an API user to the Force.com environment you are going to backing up.
+
+Continuing our ''fte'' example from "Create a Repo":
+
+# Browse to ''http://machine_name'' to access the StratoSource main menu
+# Click on ''Manage Repositories and Branches''
+# Click on ''Add'' under the ''Branches'' Heading
+# Select the appropriate repo
+#* From our example ''fte''
+#* '''NOTE''' - Because some environments can take a long time to retrieve, we don't recommend sharing ''Repos'' across Branches even though the system can handle it. If you choose to share repositories please do so at your own risk.
+# Enter a branch name - we recommend the same as the matching repo
+#* From our example ''fte''
+# Select Sandbox / Production environment
+# Enter your username & password
+#* If your StratoSource system is NOT in the approved list to access to your environment, enter the API key to login. You should get this in your email after the API users password is reset. If in doubt, enter it, it will not break anything if you have it.
+# Choose What to back up - in most cases, select everything
+#* '''NOTE''' - selecting everything will take 15+ minutes to retrieve from a fully fleshed out environment
+# Setup how often you want to backup your environment
+#* Most often is hourly, but you can also set it up as every couple of hours or days
+# Click Save.
+
+Under perfect conditions, your environment will now start backing up on the interval you selected. If you want to double check your configuration, you can manually run it from the command line (see below).
+
+===Manually Snapshot an Environment to Test Configuration===
+
+
 
 ==Setup Rally® integration==
 
