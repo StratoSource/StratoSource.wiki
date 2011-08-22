@@ -121,8 +121,31 @@ Continuing our ''fte'' example from "Create a Repo":
 
 Under perfect conditions, your environment will now start backing up on the interval you selected. If you want to double check your configuration, you can manually run it from the command line (see below).
 
+
 ===Manually Snapshot an Environment to Test Configuration===
 
+'''NOTE''' - Make sure that you aren't doing this in a 20 minute window after you expect the environment to be backed up via CRON as this can cause conflicts and corrupt the git repository.
+
+# Browse to ''http://machine_name'' to access the StratoSource main menu
+# Click on ''Manage Repositories and Branches''
+# Locate the ''crontab'' section at the bottom of the page
+# From that list of commands, select and copy the command that will be run by CRON
+#* from our example ''/usr/django/cronjob.sh fte fte''
+#* Do not copy the stuff before or after the command and it's arguments of "branch" and "repo"
+
+From a command line terminal on the server machine, run the command - from our example:
+
+ /usr/django/cronjob.sh fte fte
+
+You can now monitor the response. You should see it:
+
+# Connect to SalesForce and fetch all of the data
+# Commit the data to GIT
+# Process the differences from the last commit
+
+Assuming you see no errors, you can browse to ''http://machine_name'', click on the Branch name and see all of the files that has changed in that environment. 
+
+'''NOTE''' - In the case of a new environment, ALL files will be marked as changed. We recommend you go section by section, select all and ignore all. The system will then start detecting changes to files & configuration on whatever schedule you set it at.
 
 
 ==Setup Rally® integration==
