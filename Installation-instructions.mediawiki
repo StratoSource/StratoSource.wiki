@@ -3,9 +3,9 @@
 StratoSource has been developed, tested, and implemented on Fedora Linux.  The current distribution requires Fedora 15 or higher.  You may use Fedora on bare metal or in a VM.
 
 Recommended minimum configuration:
-* 2g memory
-* 40g available disk space
-* Dual core or better.
+* 2 Gigs memory
+* 40 Gigs available disk space
+* Dual Core or better.
 
 ==Installing the RPM==
 
@@ -82,8 +82,20 @@ Now that you have a name, we need to create the empty repository to be used to s
 
 The script will create the empty git repository, add a blank file of it and do an initial commit in order to create the appropriate branch.
 
-Next, we need to go setup Strato'''Source''' to use the repo
- 
+Next, we need to go setup Strato'''Source''' to use the repo:
+
+# Browse to ''http://machine_name'' to access the StratoSource main menu
+# Click on ''Manage Repositories and Branches''
+# Click on ''Add'' under the ''Repositories'' Heading
+# Enter a 'Name'
+#* In our example 'fte'
+# Enter a path
+#* In our example it is '/var/sfrepo/fte/'
+# Save
+
+You now have a repository setup and ready to get used. Proceed to the "Creating a Branch" section below.
+
+
 ===Creating a Branch===
 
 
