@@ -47,7 +47,7 @@ You have allow port 80 to be browsable through the firewall. Alternatively if th
 
  sudo iptables stop
 
-Test your installation by opening a browser to ''http://localhost'' or the ''http://<machine_name>''.  You should see the StratoSource main menu page.
+Test your installation by opening a browser to ''http://localhost'' or the ''http://machine_name''.  You should see the StratoSource main menu page.
 
 ==Setting up the Database==
 
@@ -73,7 +73,7 @@ The default installation of StratoSource by the RPM installer and database setup
 
 If you use [http://www.RallyDev.com RallyDev.com] to manage your Agile project, you will be happy to know that Strato'''Source''' includes integration out of the box. To setup the integration:
 
-# Browse to ''http://<machine_name>'' to access the StratoSource main menu
+# Browse to ''http://machine_name'' to access the StratoSource main menu
 # Click on ''Manage Configuration''
 # Enter your Rally Login
 # Enter your Rally Password
@@ -92,5 +92,4 @@ The Django framework on which StratoSource is built supports [http://web.mit.edu
 Use the sample Kerberos configuration file in ''/usr/django/resources/krb5.conf'' as a starting point.  Copy this file into ''/etc'' and edit as necessary to support your organization.  Then restart apache with:
 
  sudo service httpd restart
-
 
