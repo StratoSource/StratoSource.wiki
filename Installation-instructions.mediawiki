@@ -67,7 +67,25 @@ The default installation of StratoSource by the RPM installer and database setup
 * Database lockdown.  Since '''yum''' will install a MySQL database if required it will be insecure by default.  This means the MySQL '''''root user will not have a password'''''.  This is necessary for the initial database setup, but afterwards you are free to set a ''root'' password and administer as needed.
 * Authentication.  There is no default authentication, so anybody with access to the URL is allowed in.  However, Kerberos is supported.  See the Kerberos section for details.
 
+
 ==Setup a Force.com® instance==
+
+===Creating a Repo===
+
+Once all of the other configuration is done, you are now ready to setup your Force.com instances to backup. Out of the box, StratoSource creates a folder at ''/var/sfrepo/'' that is used as the base directory for all of your stored repositories. We will assume from here on that you are using that default location.
+
+Select your repo name. We suggest you name your repo, it's branch name and it's location the same, although it is not required. For the examples below we will use ''fte'' for "Functional Test Environment"
+
+Now that you have a name, we need to create the empty repository to be used to store the Fore.com Meta Data. From a command line terminal on the machine, run:
+
+ /usr/django/resources/createrepo.sh fte
+
+The script will create the empty git repository, add a blank file of it and do an initial commit in order to create the appropriate branch.
+
+Next, we need to go setup Strato'''Source''' to use the repo
+ 
+===Creating a Branch===
+
 
 ==Setup Rally® integration==
 
@@ -86,7 +104,9 @@ If you use [http://www.RallyDev.com RallyDev.com] to manage your Agile project, 
 # Click on ''Manage Stories''
 # At the right top, you will now have a ''Refresh'' button, click that to sync down all of the stories and their corresponding sprints to Strato'''Source'''
 
+
 ==Kerberos==
+
 The Django framework on which StratoSource is built supports [http://web.mit.edu/kerberos/ Kerberos] authentication.  If your organization uses Kerberos you are in luck.  Configuration is simple.
 
 Use the sample Kerberos configuration file in ''/usr/django/resources/krb5.conf'' as a starting point.  Copy this file into ''/etc'' and edit as necessary to support your organization.  Then restart apache with:
