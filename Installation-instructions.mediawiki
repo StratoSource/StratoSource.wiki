@@ -34,12 +34,13 @@ With the StratoSource RPM you either downloaded or built (your version will diff
 
 
 The rpm installation script will perform the following actions:
+
 # Install all missing dependencies (see ''specs/stratosource.spec.template'' for list)
 # Configure apache for [https://www.djangoproject.com/ Django] by appending to ''/etc/httpd/conf/httpd.conf''
 # Create an optimized ''my.cnf'' in /etc for [http://www.mysql.com/ MySQL] performance
-# Create ''memcached'' in ''/etc/sysconfig'' to configure the [http://memcached.org/ caching service].
-# Create ''django.wsgi'' in ''/usr/django'' for the native Apache/Python gateway.
-# Restart the memcached, httpd, and mysqld services.
+# Create ''memcached'' in ''/etc/sysconfig'' to configure the [http://memcached.org/ caching service]
+# Create ''django.wsgi'' in ''/usr/django'' for the native Apache/Python gateway
+# Restart the memcached, httpd, and mysqld services
 
 StratoSource will now be installed under ''/usr/django''
 
@@ -64,9 +65,9 @@ The script creates a ''stratosource'' user with a simple password, which is used
 ==Security==
 The default installation of StratoSource by the RPM installer and database setup script are not to be interpreted as anything near secure.  Any security required by your team or organization is your responsibility.  These items include:
 
-* Web access.  By default web traffic is accepted from any source.
-* Database lockdown.  Since '''yum''' will install a MySQL database if required it will be insecure by default.  This means the MySQL '''''root user will not have a password'''''.  This is necessary for the initial database setup, but afterwards you are free to set a ''root'' password and administer as needed.
-* Authentication.  There is no default authentication, so anybody with access to the URL is allowed in.  However, Kerberos is supported.  See the Kerberos section for details.
+* Web access.  By default web traffic is accepted from any source
+* Database lockdown.  Since '''yum''' will install a MySQL database if required it will be insecure by default.  This means the MySQL '''''root user will not have a password'''''.  This is necessary for the initial database setup, but afterwards you are free to set a ''root'' password and administer as needed
+* Authentication.  There is no default authentication, so anybody with access to the URL is allowed in.  However, Kerberos is supported.  See the Kerberos section for details
 
 
 ==Setup a Force.com® instance==
