@@ -101,8 +101,8 @@ You now have a repository setup and ready to be used. Proceed to the "Creating a
 ===Creating a Branch===
 
 ====Prerequisites====
-* A force.com username and password with permissions for API access.
-* A directory on your StratoSource host to be used for the git repo (default is ''/var/sfrepo'')
+* A force.com username and password with permissions for API access
+* A setup git repo on your StratoSource (ex: ''/var/sfrepo/fte'')
 
 Continuing our ''fte'' example from "Create a Repo":
 
@@ -129,16 +129,8 @@ Under perfect conditions, your environment will now start backing up on the inte
 
 '''NOTE''' - Make sure you manually run snapshots only when an automated cron snapshot isn't running or ready to run within about 10 minutes.
 
-# Browse to ''http://machine_name'' to access the StratoSource main menu
-# Click on ''Manage Repositories and Branches''
-# Locate the ''crontab'' section at the bottom of the page
-# From that list of commands, select and copy the command that will be run by CRON
-#* from our example ''/usr/django/cronjob.sh fte fte''
-#* Do not copy the stuff before or after the command and it's arguments of "branch" and "repo"
-
-From a command line terminal on the server machine, run the command - from our example:
-
- /usr/django/cronjob.sh fte fte
+Simply invoke the cronjob.sh script and give the repo and branch names.  For example, if your repo name is ''myrepo'' and the branch is ''fte'' then:
+ /usr/django/cronjob.sh myrepo fte
 
 You can now monitor the response. You should see it:
 
@@ -148,7 +140,7 @@ You can now monitor the response. You should see it:
 
 Assuming you see no errors, you can browse to ''http://machine_name'', click on the Branch name and see all of the files that has changed in that environment. 
 
-'''NOTE''' - In the case of a new environment, ALL files will be marked as changed. We recommend you go section by section, select all and ignore all. The system will then start detecting changes to files & configuration on whatever schedule you set it at.
+'''NOTE''' - The first time you process a snapshot for a new branch, ALL files and metadata will be marked as changed. We recommend you go section by section, ''select all'' and ''ignore all''. You will now have a clean baseline for new changes.
 
 
 ==Setup Rally® integration==
