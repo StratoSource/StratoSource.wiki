@@ -5,7 +5,7 @@ StratoSource has been developed, tested, and implemented on Fedora Linux.  The c
 Recommended minimum configuration:
 * 2 Gigs memory
 * 40 Gigs available disk space
-* Dual Core or better.
+* Dual Core or better
 
 ==Installing the RPM==
 
@@ -115,10 +115,10 @@ Continuing our ''fte'' example from "Create a Repo":
 # Enter your username & password
 #* If your StratoSource system is NOT in the approved list to access to your environment, enter the API key to login. You should get this in your email after the API users password is reset. If in doubt, enter it, it will not break anything if you have it.
 # Choose What to back up - in most cases, select everything
-#* '''NOTE''' - selecting everything will take 15+ minutes to retrieve from a fully fleshed out environment
+#* '''NOTE''' - selecting everything will take 15+ minutes to retrieve from a fully flushed out environment
 # Setup how often you want to backup your environment
 #* Most often is hourly, but you can also set it up as every couple of hours or days
-# Click Save.
+# Click Save
 
 Under perfect conditions, your environment will now start backing up on the interval you selected. If you want to double check your configuration, you can manually run it from the command line (see below).
 
