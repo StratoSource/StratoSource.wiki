@@ -18,10 +18,8 @@ Check out the source from github with the following:
 
 Now build the RPM:
 
-<pre>
-cd StratoSource
-./buildrpm.sh
-</pre>
+# <code>cd StratoSource</code>
+# <code>./buildrpm.sh</code>
 
 When complete you will have a StratoSource-''version''-noarch.rpm
 Follow instructions in the next section to continue.
