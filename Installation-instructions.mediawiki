@@ -149,8 +149,7 @@ If you use [http://www.RallyDev.com RallyDev.com] to manage your Agile project, 
 
 # Browse to ''http://machine_name'' to access the StratoSource main menu
 # Click on ''Manage Configuration''
-# Enter your Rally Login
-# Enter your Rally Password
+# Enter your Rally login and password
 # Check the ''rally.enabled'' checkbox
 # Click Save
 # Click on ''Select Rally Projects'' under ''Configuration Wizards''.
@@ -158,7 +157,7 @@ If you use [http://www.RallyDev.com RallyDev.com] to manage your Agile project, 
 # Click Save
 # Click on Home
 # Click on ''Manage Stories''
-# At the right top, you will now have a ''Refresh'' button, click that to sync down all of the stories and their corresponding sprints to Strato'''Source'''
+# At the right top, click the ''Refresh'' button to sync down all of the stories and their corresponding sprints to Strato'''Source'''
 
 
 ==Kerberos==
