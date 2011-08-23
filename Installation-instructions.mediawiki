@@ -78,11 +78,11 @@ Once all of the other configuration is done, you are now ready to setup your For
 
 Select your repo name. We suggest you name your repo, it's branch name and it's location the same, although it is not required. For the examples below we will use ''fte'' for "Functional Test Environment"
 
-Now that you have a name, we need to create the empty repository to be used to store the Fore.com Meta Data. From a command line terminal on the machine, run:
+Now that you have a name, we need to create the empty git repository to be used to store the Force.com Meta Data and source. From a command line terminal on the machine, run:
 
  /usr/django/resources/createrepo.sh fte
 
-The script will create the empty git repository, add a blank file of it and do an initial commit in order to create the appropriate branch.
+The script will create the empty git repository and do an initial commit in order to create the appropriate branch.
 
 Next, we need to go setup Strato'''Source''' to use the repo:
 
@@ -95,28 +95,29 @@ Next, we need to go setup Strato'''Source''' to use the repo:
 #* In our example it is '/var/sfrepo/fte/'
 # Save
 
-You now have a repository setup and ready to get used. Proceed to the "Creating a Branch" section below.
+You now have a repository setup and ready to be used. Proceed to the "Creating a Branch" section below.
 
 
 ===Creating a Branch===
 
-'''NOTE''' - In order to setup a branch, you will need to have username and password of an API user to the Force.com environment you are going to backing up.
+====Prerequisites====
+* A force.com username and password with permissions for API access.
+* A directory on your StratoSource host to be used for the git repo (default is ''/var/sfrepo'')
 
 Continuing our ''fte'' example from "Create a Repo":
 
-# Browse to ''http://machine_name'' to access the StratoSource main menu
+# Browse to ''http://machine_name'' to access the main menu
 # Click on ''Manage Repositories and Branches''
 # Click on ''Add'' under the ''Branches'' Heading
 # Select the appropriate repo
 #* From our example ''fte''
 #* '''NOTE''' - Because some environments can take a long time to retrieve, we don't recommend sharing ''Repos'' across Branches even though the system can handle it. If you choose to share repositories please do so at your own risk.
-# Enter a branch name - we recommend the same as the matching repo
-#* From our example ''fte''
-# Select Sandbox / Production environment
-# Enter your username & password
+# Enter the branch name - must match the name of the branch you setup in your repo
+# Select Sandbox or Production environment
+# Enter your Force.com username & password
 #* If your StratoSource system is NOT in the approved list to access to your environment, enter the API key to login. You should get this in your email after the API users password is reset. If in doubt, enter it, it will not break anything if you have it.
 # Choose What to back up - in most cases, select everything
-#* '''NOTE''' - selecting everything will take 15+ minutes to retrieve from a fully flushed out environment
+#* '''NOTE''' - selecting everything will take significantly longer in a full environment
 # Setup how often you want to backup your environment
 #* Most often is hourly, but you can also set it up as every couple of hours or days
 # Click Save
@@ -126,7 +127,7 @@ Under perfect conditions, your environment will now start backing up on the inte
 
 ===Manually Snapshot an Environment to Test Configuration===
 
-'''NOTE''' - Make sure that you aren't doing this in a 20 minute window after you expect the environment to be backed up via CRON as this can cause conflicts and corrupt the git repository.
+'''NOTE''' - Make sure you manually run snapshots only when an automated cron snapshot isn't running or ready to run within about 10 minutes.
 
 # Browse to ''http://machine_name'' to access the StratoSource main menu
 # Click on ''Manage Repositories and Branches''
