@@ -53,10 +53,9 @@ Test your installation by opening a browser to ''http://localhost'' or the ''htt
 
 ==Setting up the Database==
 
-To configure the MySQL database the '''first time''':
+To configure the MySQL database the '''first time''', run:
 
- cd /usr/django
- resources/mysqlsetup.sh
+ /usr/django/resources/mysqlsetup.sh
 
 This will setup the base accounts and tables necessary for StratoSource to operation.  ''Please do not run this script again on the same database''.
 
