@@ -81,7 +81,7 @@ Now that you have a name, we need to create the empty git repository to be used 
 
 The script will create the empty git repository and do an initial commit in order to create the appropriate branch.
 
-Next, we need to go setup Strato'''Source''' to use the repo:
+Next, we need to go setup StratoSource to use the repo:
 
 # Browse to ''http://machine_name'' to access the StratoSource main menu
 # Click on ''Manage Repositories and Branches''
@@ -118,7 +118,7 @@ Continuing our ''fte'' example from "Create a Repo":
 # Select Sandbox or Production environment
 # Enter your Force.com username & password
 #* If your StratoSource system is NOT in the approved list to access to your environment, enter the API key to login. You should get this in your email after the API users password is reset. If in doubt, enter it, it will not break anything if you have it.
-# Choose What to back up - in most cases, select everything
+# Choose what to back up - in most cases, select everything
 #* '''NOTE''' - selecting everything will take significantly longer in a full environment
 # Setup how often you want to backup your environment
 #* Most often is hourly, but you can also set it up as every couple of hours or days
@@ -147,7 +147,7 @@ Assuming you see no errors, you can browse to ''http://machine_name'', click on 
 
 ==Setup Rally® integration==
 
-If you use [http://www.RallyDev.com RallyDev.com] to manage your Agile project, you will be happy to know that Strato'''Source''' includes integration out of the box. To setup the integration:
+If you use [http://www.RallyDev.com RallyDev.com] to manage your Agile project, you will be happy to know that StratoSource includes integration out of the box. To setup the integration:
 
 # Browse to ''http://machine_name'' to access the StratoSource main menu
 # Click on ''Manage Configuration''
@@ -159,7 +159,7 @@ If you use [http://www.RallyDev.com RallyDev.com] to manage your Agile project, 
 # Click Save
 # Click on Home
 # Click on ''Manage Stories''
-# At the right top, click the ''Refresh'' button to sync down all of the stories and their corresponding sprints to Strato'''Source'''
+# At the right top, click the ''Refresh'' button to sync down all of the stories and their corresponding sprints to StratoSource
 
 
 ==Kerberos==
