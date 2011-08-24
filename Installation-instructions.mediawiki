@@ -25,7 +25,7 @@ Follow instructions in the next section to continue.
 
 ====From RPM====
 
-With the StratoSource RPM you either downloaded or built (your version will differ):
+With the StratoSource RPM you either [https://github.com/StratoSource/StratoSource/tree/master/latest downloaded here] or built (your version will differ):
 
  sudo yum install StratoSource-1.0.0-1-noarch.rpm
 
