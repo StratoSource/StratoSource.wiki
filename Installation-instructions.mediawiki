@@ -46,8 +46,8 @@ StratoSource will now be installed under ''/usr/django''
 
 You have allow port 80 to be browsable through the firewall. Alternatively if the machine is in a secure network, simply disable the firewall with
 
- sudo /etc/init.d/iptables save
- sudo /etc/init.d/iptables stop 
+# <code>sudo /etc/init.d/iptables save</code>
+# <code>sudo /etc/init.d/iptables stop</code>
 
 Test your installation by opening a browser to ''http://localhost'' or the ''http://machine_name''.  You should see the StratoSource main menu page.
 
