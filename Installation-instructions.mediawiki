@@ -75,7 +75,7 @@ Once all of the other configuration is done, you are now ready to setup your For
 
 Select your repo name. We suggest you name your repo, it's branch name and it's location the same, although it is not required. For the examples below we will use ''fte'' for "Functional Test Environment"
 
-Now that you have a name, we need to create the empty git repository to be used to store the Force.com Meta Data and source. From a command line terminal on the machine, run:
+Now that you have a name, we need to create the empty git repository to be used to store the Force.com Meta Data and source. From a command line terminal on the machine, run (via sudo or as root):
 
  /usr/django/resources/createrepo.sh fte
 
