@@ -97,10 +97,12 @@ You now have a repository setup and ready to be used. Proceed to the "Creating a
 
 ===Creating a Branch===
 
+
 ====Prerequisites====
 
 * A force.com username and password with permissions for API access
 * A setup git repo on your StratoSource (ex: ''/var/sfrepo/fte'')
+
 
 ====Procedure====
 
