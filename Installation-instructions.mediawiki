@@ -25,8 +25,6 @@ Follow instructions in the next section to continue.
 
 ====From RPM====
 
-Watch a [http://www.youtube.com/watch?v=glTXDeX5gm8 Demonstration Video]
-
 With the StratoSource RPM you either [https://github.com/StratoSource/StratoSource/tree/master/latest download here] or built (your version will differ):
 
  sudo yum install StratoSource-1.0.0-1-noarch.rpm
@@ -52,8 +50,6 @@ You have allow port 80 to be browsable through the firewall. Alternatively if th
 Test your installation by opening a browser to ''http://localhost'' or the ''http://machine_name''.  You should see the StratoSource main menu page.
 
 ==Setting up the Database==
-
-Watch a [http://www.youtube.com/watch?v=fZ-P2TiR9zE Demonstration Video]
 
 To configure the MySQL database the '''first time''', run:
 
@@ -132,8 +128,6 @@ Under perfect conditions, your environment will now start backing up on the inte
 
 
 ===Manually Snapshot an Environment to Test Configuration===
-
-Watch a [http://www.youtube.com/watch?v=xEvhirY6V_Q Demonstration Video]
 
 '''NOTE''' - Make sure you manually run snapshots only when an automated cron snapshot isn't running or ready to run within about 10 minutes.
 
