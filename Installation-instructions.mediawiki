@@ -53,6 +53,8 @@ Test your installation by opening a browser to ''http://localhost'' or the ''htt
 
 ==Setting up the Database==
 
+Watch a [http://www.youtube.com/watch?v=fZ-P2TiR9zE Demonstration Video]
+
 To configure the MySQL database the '''first time''', run:
 
  /usr/django/resources/mysqlsetup.sh
@@ -94,7 +96,7 @@ Next, we need to go setup StratoSource to use the repo:
 #* In our example it is '/var/sfrepo/fte/'
 # Save
 
-You now have a repository setup and ready to be used. Proceed to the "Creating a Branch" section below.
+You now have a repository setup and ready to use. Proceed to the "Creating a Branch" section below.
 
 
 ===Creating a Branch===
@@ -130,6 +132,8 @@ Under perfect conditions, your environment will now start backing up on the inte
 
 
 ===Manually Snapshot an Environment to Test Configuration===
+
+Watch a [http://www.youtube.com/watch?v=xEvhirY6V_Q Demonstration Video]
 
 '''NOTE''' - Make sure you manually run snapshots only when an automated cron snapshot isn't running or ready to run within about 10 minutes.
 
