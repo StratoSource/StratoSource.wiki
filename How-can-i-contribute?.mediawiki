@@ -10,5 +10,6 @@ Open-sourcing StratoSource was done specifically to allow people to use and ulti
 *** Let us know by filing a low priority issue with a subject ENHANCEMENT: <Your Subject>
 * Encouragement
 ** If you use StratoSource and love it, please send us your story.
-** If you tried it and hated it, please send your email to /dev/null
+** If you tried it and hated it, please send your email to /dev/null ;)
 * Anything not covered above...
+** Feel free to contact us!
