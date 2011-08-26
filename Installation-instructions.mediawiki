@@ -64,6 +64,7 @@ This will setup the base accounts and tables necessary for StratoSource to opera
 The script creates a ''stratosource'' user with a simple password, which is used exclusively by StratoSource.  You are free to use the database instance for other tools, testing, etc. but please do not change the ''stratosource'' user privileges or ''stratosource.*'' tables.
 
 ==Security==
+
 The default installation of StratoSource by the RPM installer and database setup script are not to be interpreted as anything near secure.  Any security required by your team or organization is your responsibility.  These items include:
 
 * Web access.  By default web traffic is accepted from any source
