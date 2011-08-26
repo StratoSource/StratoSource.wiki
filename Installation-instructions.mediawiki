@@ -161,7 +161,9 @@ You can now monitor the response. You should see it:
 
 Assuming you see no errors, you can browse to ''http://machine_name'', click on the Branch name and see all of the files that has changed in that environment. 
 
-'''PLEASE NOTE''' - The first time you process a snapshot for a new branch, ALL files and metadata will be marked as changed. We recommend you go section by section, ''select all'' and ''ignore all''. You will now have a clean baseline for new changes.
+'''PLEASE NOTE''' 
+* Per instructions above, please reset file ownership in the repo to apache:apache.
+* The first time you process a snapshot for a new branch, ALL files and metadata will be marked as changed. We recommend you go section by section, ''select all'' and ''ignore all''. You will now have a clean baseline for new changes.
 
 
 ==Setup Rally® integration==
