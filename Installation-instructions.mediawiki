@@ -141,7 +141,14 @@ Under perfect conditions, your environment will now start backing up on the inte
 
 '''PLEASE NOTE'''
 * Make sure you manually run snapshots only when an automated cron snapshot isn't running or ready to run within about 10 minutes.
-* It is critical that the repository is owned by the ''apache'' user (due to django / python / cron running as apache), one once this process is completed, please cd into the repo directory and ''chown -R apache:apache *'' and ''chown -R apache:apache .git''. There is an [https://github.com/StratoSource/StratoSource/issues/1 open issue] on addressing this.
+
+* It is critical that the repository is owned by the ''apache'' user (due to django / python / cron running as apache), one once this process is completed, please cd into the repo directory and:
+
+ chown -R apache:apache * 
+and
+ chown -R apache:apache .git
+
+* There is an [https://github.com/StratoSource/StratoSource/issues/1 open issue] on addressing this.
 
 Simply invoke the cronjob.sh script and give the repo and branch names.  For example, if your repo name is ''myrepo'' and the branch is ''fte'' then:
  /usr/django/cronjob.sh myrepo fte
