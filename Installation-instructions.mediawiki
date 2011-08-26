@@ -20,15 +20,19 @@ Recommended minimum configuration:
 Check out the source from github with the following:
 
 <code>
-* git clone git@github.com:StratoSource/StratoSource.git
+
+ git clone git@github.com:StratoSource/StratoSource.git
+
 </code>
 
 Now build the RPM:
 
-'''
-* cd StratoSource
-* /buildrpm.sh
-'''
+<code>
+
+cd StratoSource
+/buildrpm.sh
+
+</code>
 
 When complete you will have a StratoSource-''version''-noarch.rpm
 Follow instructions in the next section to continue.
