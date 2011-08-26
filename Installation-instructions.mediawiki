@@ -19,9 +19,9 @@ Recommended minimum configuration:
 
 Check out the source from github with the following:
 
-'''
+<code>
 * git clone git@github.com:StratoSource/StratoSource.git
-'''
+</code>
 
 Now build the RPM:
 
