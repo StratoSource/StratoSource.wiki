@@ -22,9 +22,8 @@ Check out the source from github with the following:
 
 Now build the RPM:
 
- cd StratoSource
-<br/>
- /buildrpm.sh
+* cd StratoSource
+* /buildrpm.sh
 
 When complete you will have a StratoSource-''version''-noarch.rpm
 Follow instructions in the next section to continue.
@@ -33,7 +32,7 @@ Follow instructions in the next section to continue.
 
 With the StratoSource RPM you either [https://github.com/StratoSource/StratoSource/tree/master/latest download here] (or use wget to download it from command line) or built:
 
- sudo yum install StratoSource-VERSION-noarch.rpm
+* sudo yum install StratoSource-VERSION-noarch.rpm
 
 * Please note - if you don't use yum (for instance using rpm -i) it will NOT get dependencies.
 * More here about [[what the rpm installation script does]].
@@ -42,7 +41,8 @@ StratoSource will now be installed under ''/usr/django''
 
 You have allow port 80 to be browsable through the firewall. Alternatively if the machine is in a secure network, simply disable the firewall with
 
- sudo /etc/init.d/iptables save; sudo /etc/init.d/iptables stop
+* sudo service iptables save
+* sudo service iptables stop
 
 Test your installation by opening a browser to ''http://localhost'' or the ''http://machine_name''.  You should see the StratoSource main menu page.
 
@@ -50,7 +50,7 @@ Test your installation by opening a browser to ''http://localhost'' or the ''htt
 
 To configure the MySQL database the '''first time''', run:
 
- /usr/django/resources/mysqlsetup.sh
+* /usr/django/resources/mysqlsetup.sh
 
 This will setup the base accounts and tables necessary for StratoSource to operation.  ''Please do not run this script again on the same database''.
 
