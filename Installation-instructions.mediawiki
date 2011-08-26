@@ -29,7 +29,7 @@ Now build the RPM:
 
 <code>
 
-cd StratoSource
+cd StratoSource\n
 /buildrpm.sh
 
 </code>
