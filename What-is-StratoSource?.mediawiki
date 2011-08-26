@@ -48,7 +48,7 @@ It is geared towards:
 ==Contact/Support==
 
 Use the Issue Tracker on this site to log problems with the product.
-If you are lucky you can catch us on our IRC FreeNode channel #StratoSource.  Either we or the community will try to help with issues or questions.
+If you are lucky you can catch us on our IRC FreeNode channel '''#StratoSource'''.  Either we or the community will try to help with issues or questions.
 
 ==What is with the name?==
 
