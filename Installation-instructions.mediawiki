@@ -57,7 +57,9 @@ To configure the MySQL database the '''first time''', run:
 
  /usr/django/resources/mysqlsetup.sh
 
-This will setup the base accounts and tables necessary for StratoSource to operation.  ''Please do not run this script again on the same database''.
+This will setup the base accounts and tables necessary for StratoSource to operation.  
+
+'''NOTE''' - ''Please do not run this script again on the same database''.
 
 The script creates a ''stratosource'' user with a simple password, which is used exclusively by StratoSource.  You are free to use the database instance for other tools, testing, etc. but please do not change the ''stratosource'' user privileges or ''stratosource.*'' tables.
 
