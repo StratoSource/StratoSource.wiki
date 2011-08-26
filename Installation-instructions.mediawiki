@@ -9,7 +9,11 @@ Recommended minimum configuration:
 
 ==Installing the RPM==
 
-'''Note''': These instructions assume an intermediate level of Linux shell and administrative knowledge.
+'''Notes''' 
+
+* These instructions assume an intermediate level of Linux shell and administrative knowledge.
+* Please read instructions careful and don't just copy and paste commands, many of the commands need to be customized to match your environment.
+
 
 ====From Source====
 
@@ -18,28 +22,20 @@ Check out the source from github with the following:
 
 Now build the RPM:
 
- cd StratoSource; /buildrpm.sh
+ cd StratoSource
+ /buildrpm.sh
 
 When complete you will have a StratoSource-''version''-noarch.rpm
 Follow instructions in the next section to continue.
 
 ====From RPM====
 
-With the StratoSource RPM you either [https://github.com/StratoSource/StratoSource/tree/master/latest download here] or built (your version will differ):
+With the StratoSource RPM you either [https://github.com/StratoSource/StratoSource/tree/master/latest download here] (or use wget to download it from command line) or built:
 
- sudo yum install StratoSource-1.0.0-1-noarch.rpm
+ sudo yum install StratoSource-VERSION-noarch.rpm
 
 * Please note - if you don't use yum (for instance using rpm -i) it will NOT get dependencies.
-
-
-The rpm installation script will perform the following actions:
-
-# Install all missing dependencies (see ''specs/stratosource.spec.template'' for list)
-# Configure apache for [https://www.djangoproject.com/ Django] by appending to ''/etc/httpd/conf/httpd.conf''
-# Create an optimized ''my.cnf'' in /etc for [http://www.mysql.com/ MySQL] performance
-# Create ''memcached'' in ''/etc/sysconfig'' to configure the [http://memcached.org/ caching service]
-# Create ''django.wsgi'' in ''/usr/django'' for the native Apache/Python gateway
-# Restart the memcached, httpd, and mysqld services
+* More here about [[what the rpm installation script does]].
 
 StratoSource will now be installed under ''/usr/django''
 
