@@ -36,8 +36,8 @@ With the StratoSource RPM you either [https://github.com/StratoSource/StratoSour
 
  sudo yum install StratoSource-VERSION-noarch.rpm
 
-* '''PLEASE NOTE''' - If you don't use yum (for instance using rpm -i) it will NOT get dependencies.
-* More here about [[what the rpm installation script does]].
+* '''PLEASE NOTE''' - If you don't use yum but rather rpm -i, dependencies will not get fetched.
+* More here about [[what the rpm installation script does]]
 
 ====Installation Location and Post Install Setup====
 
