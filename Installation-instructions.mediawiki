@@ -9,7 +9,7 @@ Recommended minimum configuration:
 
 ==Installing the RPM==
 
-'''Notes''' 
+''' PLEASE NOTE '''
 
 * These instructions assume an intermediate level of Linux shell and administrative knowledge.
 * Please read instructions careful and don't just copy and paste commands, many of the commands need to be customized to match your environment.
@@ -36,7 +36,7 @@ With the StratoSource RPM you either [https://github.com/StratoSource/StratoSour
 
  sudo yum install StratoSource-VERSION-noarch.rpm
 
-* Please note - if you don't use yum (for instance using rpm -i) it will NOT get dependencies.
+* '''PLEASE NOTE''' - If you don't use yum (for instance using rpm -i) it will NOT get dependencies.
 * More here about [[what the rpm installation script does]].
 
 ====Installation Location and Post Install Setup====
@@ -59,7 +59,7 @@ To configure the MySQL database the '''first time''', run:
 
 This will setup the base accounts and tables necessary for StratoSource to operation.  
 
-'''NOTE''' - ''Please do not run this script again on the same database''.
+'''PLEASE NOTE''' - ''Please do not run this script again on the same database''.
 
 The script creates a ''stratosource'' user with a simple password, which is used exclusively by StratoSource.  You are free to use the database instance for other tools, testing, etc. but please do not change the ''stratosource'' user privileges or ''stratosource.*'' tables.
 
@@ -78,7 +78,12 @@ The default installation of StratoSource by the RPM installer and database setup
 
 Once all of the other configuration is done, you are now ready to setup your Force.com instances to backup. Out of the box, StratoSource creates a folder at ''/var/sfrepo/'' that is used as the base directory for all of your stored repositories. We will assume from here on that you are using that default location.
 
-Select your repo name. We suggest you name your repo, it's branch name and it's location the same, although it is not required. For the examples below we will use ''fte'' for "Functional Test Environment"
+Select your repo name. We suggest you name your repo, it's branch name and it's location the same, although it is not required. 
+
+''' PLEASE NOTE '''
+
+* Names are case sensitive as they correspond to locations on a Linux file-system as well as objects in GIT
+* For the ''examples'' below we will use '''fte''' for "Functional Test Environment"
 
 Now that you have a name, we need to create the empty git repository to be used to store the Force.com Meta Data and source. From a command line terminal on the machine, run (via sudo or as root):
 
@@ -118,13 +123,13 @@ Continuing our ''fte'' example from "Create a Repo":
 # Click on ''Add'' under the ''Branches'' Heading
 # Select the appropriate repo
 #* From our example ''fte''
-#* '''NOTE''' - Because some environments can take a long time to retrieve, we don't recommend sharing ''Repos'' across Branches even though the system can handle it. If you choose to share repositories please do so at your own risk.
+#* '''PLEASE NOTE''' - Because some environments can take a long time to retrieve, we don't recommend sharing ''Repos'' across Branches even though the system can handle it. If you choose to share repositories please do so at your own risk.
 # Enter the branch name - must match the name of the branch you setup in your repo
 # Select Sandbox or Production environment
 # Enter your Force.com username & password
 #* If your StratoSource system is NOT in the approved list to access to your environment, enter the API key to login. You should get this in your email after the API users password is reset. If in doubt, enter it, it will not break anything if you have it.
 # Choose what to back up - in most cases, select everything
-#* '''NOTE''' - selecting everything will take significantly longer in a full environment
+#* '''PLEASE NOTE''' - selecting everything will take significantly longer in a full environment
 # Setup how often you want to backup your environment
 #* Most often is hourly, but you can also set it up as every couple of hours or days
 # Click Save
@@ -134,7 +139,7 @@ Under perfect conditions, your environment will now start backing up on the inte
 
 ===Manually Snapshot an Environment to Test Configuration===
 
-'''NOTE''' - Make sure you manually run snapshots only when an automated cron snapshot isn't running or ready to run within about 10 minutes.
+'''PLEASE NOTE''' - Make sure you manually run snapshots only when an automated cron snapshot isn't running or ready to run within about 10 minutes.
 
 Simply invoke the cronjob.sh script and give the repo and branch names.  For example, if your repo name is ''myrepo'' and the branch is ''fte'' then:
  /usr/django/cronjob.sh myrepo fte
@@ -147,7 +152,7 @@ You can now monitor the response. You should see it:
 
 Assuming you see no errors, you can browse to ''http://machine_name'', click on the Branch name and see all of the files that has changed in that environment. 
 
-'''NOTE''' - The first time you process a snapshot for a new branch, ALL files and metadata will be marked as changed. We recommend you go section by section, ''select all'' and ''ignore all''. You will now have a clean baseline for new changes.
+'''PLEASE NOTE''' - The first time you process a snapshot for a new branch, ALL files and metadata will be marked as changed. We recommend you go section by section, ''select all'' and ''ignore all''. You will now have a clean baseline for new changes.
 
 
 ==Setup Rally® integration==
