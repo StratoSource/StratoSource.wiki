@@ -27,7 +27,7 @@ Now build the RPM:
 then
  ./buildrpm.sh
 
-When complete you will have a StratoSource-''version''-noarch.rpm
+When complete you will have a StratoSource-''VERSION''-noarch.rpm
 Follow instructions in the next section to continue.
 
 ====From RPM====
