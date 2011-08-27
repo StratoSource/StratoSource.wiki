@@ -3,6 +3,7 @@ Welcome to the StratusSource wiki!
 Please visit any of the following sections
 
 * [[What is StratoSource?]]
+** [https://github.com/StratoSource/StratoSource/wiki/What-is-StratoSource%3F#wiki-What_does_it_do What does it do?]
 * [[Installation Instructions]]
 * [[Feature Road Map]]
 * [[How can I contribute?]]
