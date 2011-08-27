@@ -201,4 +201,4 @@ Next, you have to modify Apache to by default authenticate with Kerberos, [http:
 
  sudo service httpd restart
 
-You should now be prompted to login with a username and password to access CollabSRC.
+You should now be prompted to login with a username and password to access StratoSource.
