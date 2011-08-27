@@ -196,6 +196,8 @@ Edit:
 And uncomment:
 
  'django.contrib.auth.middleware.RemoteUserMiddleware',
+and
+ AUTHENTICATION_BACKENDS = ( 'django.contrib.auth.backends.RemoteUserBackend', )
 
 Next, you have to modify Apache to by default authenticate with Kerberos, [http://modauthkerb.sourceforge.net/configure.html Instructions Here]. Then restart apache with:
 
