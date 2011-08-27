@@ -8,6 +8,7 @@ Please visit any of the following sections
 ** [https://github.com/StratoSource/StratoSource/wiki/What-is-StratoSource%3F#wiki-Who_is_this_for Who is it for?]
 ** [https://github.com/StratoSource/StratoSource/wiki/What-is-StratoSource%3F#wiki-ContactSupport Contact / Support]
 ** [https://github.com/StratoSource/StratoSource/wiki/What-is-StratoSource%3F#wiki-What_is_with_the_name What's with the name?]
+* [[Screenshots]]
 * [[Installation Instructions]]
 ** [https://github.com/StratoSource/StratoSource/wiki/Installation-instructions#wiki-Operating_System_Prerequisites Operating System Prerequisites]
 ** [https://github.com/StratoSource/StratoSource/wiki/Installation-instructions#wiki-Installing_the_RPM Installing StratoSource]
