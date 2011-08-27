@@ -41,4 +41,4 @@ Send around a single link to the team to represent a release:
 
 [[images/screenshots/Stories.png]]
 
-Delete and refresh stories from [RallyDev.com Rally]. Support one or more projects.
+Delete and refresh stories from [http://www.RallyDev.com Rally]. Support one or more projects.
