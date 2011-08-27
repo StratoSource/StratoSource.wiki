@@ -15,7 +15,7 @@ Recommended minimum configuration:
 * Please read instructions careful and don't just copy and paste commands, many of the commands need to be customized to match your environment.
 
 
-====From Source====
+====From Source (More Advanced)====
 
 Check out the source from github with the following:
 
@@ -30,7 +30,7 @@ then
 When complete you will have a StratoSource-''VERSION''-noarch.rpm
 Follow instructions in the next section to continue.
 
-====From RPM====
+====From RPM (Most Common)====
 
 With the StratoSource RPM you either [https://github.com/StratoSource/StratoSource/tree/master/latest download here] (or use wget to download it from command line) or built:
 
