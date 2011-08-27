@@ -4,6 +4,10 @@ Please visit any of the following sections
 
 * [[What is StratoSource?]]
 ** [https://github.com/StratoSource/StratoSource/wiki/What-is-StratoSource%3F#wiki-What_does_it_do What does it do?]
+** [https://github.com/StratoSource/StratoSource/wiki/What-is-StratoSource%3F#wiki-How_does_it_work How does it work?]
+** [https://github.com/StratoSource/StratoSource/wiki/What-is-StratoSource%3F#wiki-Who_is_this_for Who is it for?]
+** [https://github.com/StratoSource/StratoSource/wiki/What-is-StratoSource%3F#wiki-ContactSupport Contact / Support]
+** [https://github.com/StratoSource/StratoSource/wiki/What-is-StratoSource%3F#wiki-What_is_with_the_name What's with the name?]
 * [[Installation Instructions]]
 * [[Feature Road Map]]
 * [[How can I contribute?]]
