@@ -23,7 +23,7 @@ Snapshots can be setup to occur at hourly or less intervals. Completely customiz
 
 [[images/screenshots/ReleaseManagement.png]]
 
-You can create releases, tracking dates and stories contained in a release.
+Create releases, set target date, release date and associate stories contained in a release.
 
 
 ====Generated Release Manifest====
@@ -33,8 +33,8 @@ You can create releases, tracking dates and stories contained in a release.
 Send around a single link to the team to represent a release:
 
 * Notes / Instructions
-* Objects & Configuration Changes
 * Stories
+* Objects & Configuration Changes
 
 
 ====Story Management and Syncing====
