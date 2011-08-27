@@ -187,7 +187,22 @@ If you use [http://www.RallyDev.com RallyDev.com] to manage your Agile project, 
 
 The Django framework on which StratoSource is built supports [http://web.mit.edu/kerberos/ Kerberos] authentication.  If your organization uses Kerberos you are in luck.  Configuration is simple.
 
-Use the sample Kerberos configuration file in ''/usr/django/resources/krb5.conf'' as a starting point.  Copy this file into ''/etc'' and edit as necessary to support your organization.  Then restart apache with:
+Use the sample Kerberos configuration file in ''/usr/django/resources/krb5.conf'' as a starting point.  Copy this file into ''/etc'' and edit as necessary to support your organization.  
+
+Edit:
+
+ /usr/django/stratosource/settings.py
+
+And uncomment:
+
+ 'django.contrib.auth.middleware.RemoteUserMiddleware',
+
+Next, you have to modify Apache to by default authenticate with Kerberos, edit:
+
+ 
+
+Then restart apache with:
 
  sudo service httpd restart
 
+You should now be prompted to login with a username and password to access CollabSRC.
