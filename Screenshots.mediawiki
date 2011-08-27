@@ -1,17 +1,31 @@
 ====Landing Screen====
 [[images/screenshots/Home.png]]
+Navigate to different sections of the application.
+
 
 ====List of Changes Detected====
 [[images/screenshots/TrackChanges.png]]
+See objects that have changed, associate them to stories, see collisions etc.
+
 
 ====Setting up and Scheduling a Snapshot====
 [[images/screenshots/SnapshotManagement.png]]
+Snapshots can be setup to occur at hourly or less intervals. Completely customizable.
+
 
 ====Create and Manage Releases====
 [[images/screenshots/ReleaseManagement.png]]
+You can create releases, tracking dates and stories contained in a release.
+
 
 ====Generated Release Manifest====
 [[images/screenshots/ReleaseManifest.png]]
+Send around a single link to the team to represent a release:
+* Notes / Instructions
+* Objects & Configuration Changes
+* Stories
+
 
 ====Story Management and Syncing====
 [[images/screenshots/Stories.png]]
+Delete and refresh stories from [RallyDev.com Rally]. Support one or more projects.
