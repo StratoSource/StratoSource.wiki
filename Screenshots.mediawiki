@@ -1,0 +1,17 @@
+====Landing Screen====
+[[images/screenshots/Home.png]]
+
+====List of Changes Detected====
+[[images/screenshots/TrackChanges.png]]
+
+====Setting up and Scheduling a Snapshot====
+[[images/screenshots/SnapshotManagement.png]]
+
+====Create and Manage Releases====
+[[images/screenshots/ReleaseManagement.png]]
+
+====Generated Release Manifest====
+[[images/screenshots/ReleaseManifest.png]]
+
+====Story Management and Syncing====
+[[images/screenshots/Stories.png]]
