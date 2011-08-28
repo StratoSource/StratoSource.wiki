@@ -50,6 +50,9 @@ It is geared towards:
 Use the Issue Tracker on this site to log problems with the product.
 If you are lucky you can catch us on our IRC FreeNode channel '''#StratoSource'''.  Either we or the community will try to help with issues or questions.
 
+==License==
+StratoSource is released under the [http://www.gnu.org/licenses/gpl-3.0.html GPLv3] license.
+
 ==What is with the name?==
 
 Strato'''Source''' started as a bridge building initiative by a couple of Force.com developers inside of [http://www.redhat.com Red Hat]. Due to the continued increase in complexity of their SalesForce instance, it was getting harder and harder to track changes and figure out what should and should not be in a release.
