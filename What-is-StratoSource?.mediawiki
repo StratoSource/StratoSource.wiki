@@ -64,3 +64,5 @@ The developers got asked to present the tool at DreamForce 2011 as part of a int
 Legal requested a couple of names be chosen to vet for availability. Due to the goal of backing up the "Cloud", one of the names the developers came up with was "Stratus Source" (named after Stratus clouds). Unfortunately the developer that sent that name to legal, mistyped it as "Strato"Source. Well that is what Legal approved, and ultimately what stuck. 
 
 That is how the name ended up sounding more like "StratoSaurus" than Stratus Clouds.
+
+[[images/stratosaurus_small.png|frame]]
