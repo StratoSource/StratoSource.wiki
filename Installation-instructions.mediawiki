@@ -2,6 +2,13 @@
 
 StratoSource has been developed, tested, and implemented on Fedora Linux.  The current distribution requires Fedora 15 or higher.  You may use Fedora on bare metal or in a VM.
 
+We recommend that you disable SELinux on the machine by editing
+ /etc/selinux/config
+and setting
+ SELINUX=disabled
+
+You will need to reboot for it to take effect. Alternatively you can setup permissions to any files that cause you issues from a permissions standpoint.
+
 Recommended minimum configuration:
 * 2 Gigs memory
 * 40 Gigs available disk space
