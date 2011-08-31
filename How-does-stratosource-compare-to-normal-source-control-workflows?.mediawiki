@@ -1,7 +1,15 @@
 ===Traditional Source Control Flow===
 
+Traditional version control systems lives with the cycle of:
+
+# Developers pushing code up to a central repository
+# From there a build is created
+# Which gets deployed to QA
+# And once tested gets pushed to production
+
 [[images/codeflow/Traditional.png]]
 
+This works fine if your system is ALL or MOSTLY Source Code.
 
 ===Combining Traditional Source Control Flows with Force.com===
 
