@@ -1,0 +1,13 @@
+===Traditional Source Control Flow===
+
+[[images/codeflow/Traditional.png]]
+
+
+===Combining Traditional Source Control Flows with Force.com===
+
+[[images/codeflow/TraditionalPlusSalesforce.png]]
+
+
+===The StratoSource Approach===
+
+[[images/codeflow/StratoSource.png]]
