@@ -1,6 +1,6 @@
 ==What does it do?==
 
-Strato'''Source''' is a backup and change tracking tool for Force.com Projects. It is designed to help fill the void in Cloud based development environments where multiple people are working in close proximity in the cloud. It:
+Strato'''Source''' is a backup and change tracking tool for Force.com Projects. It is designed to help fill the void in Cloud based development environments where multiple people are working in close proximity. It:
 
 * Backs up the environment configuration
 * Tracks what changed
