@@ -28,4 +28,8 @@ When you try to apply this to a Force.com environment where most implementations
 
 ===The StratoSource Approach===
 
+StratoSource throws the traditional "push to the repository" approach to code development out of the window. Rather, it takes a pull based approach taking "snapshots" of code on some fixed interval. This simple change in approach makes this an inclusive approach that not only works for Developers, but also Systems Administrators and Business Administrators.
+
+Only downside at the moment is that you cannot automatically detect who has made which change, so some responsibility will be put on the Developer and Admin to claim changes in StratoSource. Experience has shown this not to be a major limitation, although it will be added as soon as Force.com gives access to that META Data.
+
 [[images/codeflow/StratoSource.png]]
