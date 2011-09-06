@@ -48,8 +48,12 @@ It is geared towards:
 
 ==Contact/Support==
 
-Use the Issue Tracker on this site to log problems with the product.
-If you are lucky you can catch us on our IRC FreeNode channel '''#StratoSource'''.  Either we or the community will try to help with issues or questions.
+There are a number of ways you can contact us:
+
+* If you have a success story to share with us on how StratoSource helped you, please send it to ''success at stratosource.com''.
+* Use the Issue Tracker on this site to log problems with the product.
+* If you are lucky you can catch us on our IRC FreeNode channel '''#StratoSource'''.  Either we or the community will try to help with issues or questions.
+* As a last resort, you can email us at ''support at stratosource.com''. We cannot guarantee turnaround times but will try to answer any questions that come up.
 
 ==License==
 StratoSource is released under the [http://www.gnu.org/licenses/gpl-3.0.html GPLv3] license.
