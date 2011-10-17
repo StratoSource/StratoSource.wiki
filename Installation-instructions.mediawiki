@@ -141,7 +141,7 @@ Continuing our ''fte'' example from "Create a Repo":
 #* Most often is hourly, but you can also set it up as every couple of hours or days
 # Click Save
 
-Under perfect conditions, your environment will now start backing up on the interval you selected. If you want to double check your configuration, you can manually run it from the command line (see below).
+Under perfect conditions, your environment will now start backing up on the interval you selected. If you want to double check your configuration, you can manually run it (see below).
 
 
 ===Manually Snapshot an Environment to Test Configuration===
@@ -149,16 +149,13 @@ Under perfect conditions, your environment will now start backing up on the inte
 '''PLEASE NOTE'''
 * Make sure you manually run snapshots only when an automated cron snapshot isn't running or ready to run within about 10 minutes.
 
-* It is critical that the repository is owned by the ''apache'' user (due to django / python / cron running as apache), once this process is completed, please cd into the repo directory and:
+* It is critical that the repository is owned by the ''apache'' user (due to django / python / cron running as apache), once configuration is completed, please cd into the repo directory and:
 
  chown -R apache:apache * 
 and
  chown -R apache:apache .git
 
-* There is an [https://github.com/StratoSource/StratoSource/issues/1 open issue] on addressing this.
-
-Simply invoke the cronjob.sh script and give the repo and branch names.  For example, if your repo name is ''myrepo'' and the branch is ''fte'' then:
- /usr/django/cronjob.sh myrepo fte
+To run a job, go back to Manage Repos and Branches and use the Snapshow Now link to run a specific job.
 
 You can now monitor the response. You should see it:
 
