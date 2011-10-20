@@ -147,6 +147,7 @@ Under perfect conditions, your environment will now start backing up on the inte
 ===Manually Snapshot an Environment to Test Configuration===
 
 '''PLEASE NOTE'''
+
 * Make sure you manually run snapshots only when an automated cron snapshot isn't running or ready to run within about 30 minutes.
 
 To run a job, go back to Manage Repos and Branches and use the Snapshow Now link to run a specific job.
@@ -160,6 +161,7 @@ You can now monitor the response. You should see it:
 Assuming you see no errors, you can browse to ''http://machine_name'', click on the Branch name and see all of the files that has changed in that environment. 
 
 '''PLEASE NOTE''' 
+
 * The first time you process a snapshot for a new branch, ALL files and metadata will be marked as changed. You can use the "Mark All Released" to simply reset the view and start tracking changes.
 * It is critical that the repository is owned by the ''apache'' user (due to django / python / cron running as apache)
 
