@@ -39,9 +39,13 @@ Follow instructions in the next section to continue.
 
 ====From RPM (Suggested)====
 
-With the StratoSource RPM you either [https://github.com/StratoSource/StratoSource/tree/master/latest start here], click on the latest RPM and click on the "raw" link to download the binary (or use wget to download it from command line) or built:
+With the StratoSource RPM you either [https://github.com/StratoSource/StratoSource/tree/master/latest start here], click on the latest RPM and click on the "raw" link to download the binary (or pass the URL into yum):
 
  sudo yum install StratoSource-VERSION-noarch.rpm
+
+or (make sure you have the raw in the URL)
+
+ sudo yum install https://github.com/StratoSource/StratoSource/raw/master/latest/stratosource-VERSION-noarch.rpm
 
 * '''PLEASE NOTE''' - If you don't use yum but rather rpm -i, dependencies will not get fetched.
 * More here about [[what the rpm installation script does]]
