@@ -1,4 +1,7 @@
-===2.6.2-2===
+===Deployment Support (2012.2.24) ===
+We have renewed our effort to add deployment support.  Significant refactoring of the POC code has been done and testing has been fruitful so far.  We are still a long way off but making better progress now. There is light at the end of the tunnel.
+
+===Release 2.6.2-2 (2012.2.23)===
 Fixed a problem during install where the current mysql rpm installation does not set permissions in /var/lib/mysql properly.  If you already installed and having this problem you can fix manually from a command shell with:
 
  sudo chown -R mysql.mysql /var/lib/mysql; mysql_install_db
