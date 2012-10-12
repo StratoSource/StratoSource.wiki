@@ -1,7 +1,7 @@
 ==Presentation and Demo==
 
 * [http://www.youtube.com/watch?v=PbCA-DX5k38 Watch our Dreamforce 2012 Session and Demo about StratoSource]
-* [http://www.youtube.com/watch?v=c4C2Jy-74sU Watch our Dreamforce 2011 Session and Demo about StratoSource]
+* [http://www.youtube.com/watch?v=c4C2Jy-74sU Watch our Dreamforce 2011 Session on GIT featuring StratoSource]
 
 ==What does it do?==
 
