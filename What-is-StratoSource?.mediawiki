@@ -1,3 +1,5 @@
+[http://www.youtube.com/watch?v=PbCA-DX5k38 Watch our Dreamforce 2012 Session and Demo about StratoSource]
+
 ==What does it do?==
 
 Strato'''Source''' is a backup and change tracking tool for Force.com Projects. It is designed to help fill the void in Cloud based development environments where multiple people are working in close proximity. It:
