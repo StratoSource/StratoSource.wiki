@@ -3,7 +3,7 @@
 StratoSource has been developed on Fedora Linux and is tested on Fedora Linux & Red Hat Enterprise Linux (RHEL).  The current distribution requires:
 
 * Fedora 15 or higher
-* RHEL 6.3 or higher with the appropriate [http://fedoraproject.org/wiki/EPEL Fedora EPEL] repo installed
+* RHEL 6.3 or higher with the appropriate [http://fedoraproject.org/wiki/EPEL Fedora EPEL] yum repo installed
 
 You may use Fedora on bare metal or in a VM.
 
