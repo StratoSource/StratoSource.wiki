@@ -1,8 +1,8 @@
-== 1.0 ==
+==1.0==
 
-== 2.0 ==
+==2.0==
 
-=== 2.9.x ===
+===2.9.x===
 * A new simplified releases strategy that makes all releases span across all branches
 * An Updated Story page that:
 ** Has "Release Tasks" (you can create, edit and delete them)
@@ -20,5 +20,5 @@
 ** The "associate stories to release" button bug is fixed (that dropped stories when you used the sprint filter)
 ** To edit tasks, you now have to double click
 
-=== 2.10.x ===
+===2.10.x===
 * Web Proxy Support
