@@ -1,4 +1,6 @@
 ==1.0==
+===1.0===
+* Release open source with all initial features
 ===1.1===
 * Security fix for storing rally passwords
 ** You now have to enter the password twice and it will not display it again after saving
