@@ -25,3 +25,4 @@
 * Release calendar
 ** Automatically plots releases
 ** Sharable across multiple stratosource instances
+* Release names are now editable
