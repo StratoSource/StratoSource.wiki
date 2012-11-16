@@ -1,5 +1,5 @@
 ==1.0==
-===1.1.0===
+===1.1===
 * Security fix for storing rally passwords
 ** You now have to enter the password twice and it will not display it again after saving
 * Cron Enabled checkbox on branches
