@@ -11,16 +11,16 @@
 
 ==2.0==
 
-===2.1.8===
+===2.1===
 * Added schedulable Unit test runs w/ email reports
 
-===2.2.0===
+===2.2===
 * Added release tasks
 
-===2.5.3===
+===2.5===
 * Refactoring of how stories get associated with releases
 
-===2.9.x===
+===2.9===
 * A new simplified releases strategy that makes all releases span across all branches
 * An Updated Story page that:
 ** Has "Release Tasks" (you can create, edit and delete them)
@@ -38,7 +38,7 @@
 ** The "associate stories to release" button bug is fixed (that dropped stories when you used the sprint filter)
 ** To edit tasks, you now have to double click
 
-===2.10.x===
+===2.10===
 * Web Proxy Support
 * Release calendar
 ** Automatically plots releases
