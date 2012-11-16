@@ -11,6 +11,12 @@
 
 ==2.0==
 
+===2.1.8===
+* Added schedulable Unit test runs w/ email reports
+
+===2.2.0===
+* Added release tasks
+
 ===2.9.x===
 * A new simplified releases strategy that makes all releases span across all branches
 * An Updated Story page that:
