@@ -41,6 +41,7 @@
 ** To edit tasks, you now have to double click
 
 ===2.10===
+* Added RHEL 6.3 (w/ EPEL) support
 * Web Proxy Support
 * Release calendar
 ** Automatically plots releases
