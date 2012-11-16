@@ -1,4 +1,13 @@
 ==1.0==
+===1.1.0===
+* Security fix for storing rally passwords
+** You now have to enter the password twice and it will not display it again after saving
+* Cron Enabled checkbox on branches
+** You can now set a branch to not snapshot (for old branches)
+* "Snapshot Now" and "Last Run" access to logs for Branches
+** Manually kick off a run if needed - note - it can take up to 50 minutes to run
+** Check the log of the last run
+** See when errors are happening.
 
 ==2.0==
 
