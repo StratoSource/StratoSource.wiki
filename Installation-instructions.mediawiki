@@ -105,7 +105,7 @@ Now that you have a name, we need to create the empty git repository to be used 
 
  /usr/django/resources/createrepo.sh fte
 
-The script will create the empty git repository and do an initial commit in order to create the appropriate branch.
+The script will create the empty git repository and do an initial commit in order to create the appropriate branch. It will add a code directory under it that contains the git repo.
 
 Next, we need to go setup StratoSource to use the repo:
 
@@ -115,7 +115,7 @@ Next, we need to go setup StratoSource to use the repo:
 # Enter a 'Name'
 #* In our example 'fte'
 # Enter a path
-#* In our example it is '/var/sfrepo/fte/'
+#* In our example it is '/var/sfrepo/fte/code'
 # Save
 
 You now have a repository setup and ready to use. Proceed to the "Creating a Branch" section below.
