@@ -1,4 +1,4 @@
-=== Updating Improvements ===
+=== Forthcoming Improvements ===
 * Source upgrade to support latest version of Django.
 * RPM installation now supports MariaDB.
 * Experimental setup wizard.  SS will check your database when you load the home page and offer to setup for you if starting clean. This is helpful when you want to host your database on another machine.
