@@ -1,3 +1,15 @@
+=== Updating Improvements ===
+* Source upgrade to support latest version of Django.
+* RPM installation now supports MariaDB.
+* Experimental setup wizard.  SS will check your database when you load the home page and offer to setup for you if starting clean. This is helpful when you want to host your database on another machine.
+* Source changes and included Dockerfile to build and run Apache and Stratosource in a container, mapped to your filesystem and database server of choice.
+* UI refresh. Same content, updated look based on Bootstrap3.
+* New setup script to make running in development mode easier.
+* The unreleased page user list will only contain active users rather than everyone who ever logged in.
+* Story page hides stories older than 6 months to improve performance and use.
+* Repo statistics on the home page (classes,pages,triggers - files, lines, bytes).
+* Many other little nips and tucks.
+
 === Stratosource v2 coming in September '16 ===
 The final spit n polish is being put on v2 and we're updating our own Stratosource VMs with the new version.  After a couple of weeks of live testing we'll push out to Github.
 
