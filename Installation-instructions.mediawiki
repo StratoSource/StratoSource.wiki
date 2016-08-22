@@ -2,8 +2,8 @@
 
 StratoSource has been developed on Fedora Linux and is tested on Fedora Linux & Red Hat Enterprise Linux (RHEL).  The current distribution requires:
 
-* Fedora 15 or higher
-* RHEL 6.3 or higher with the appropriate [http://fedoraproject.org/wiki/EPEL Fedora EPEL] yum repo installed
+* Fedora 24 or higher
+* RHELCentOs 7 or higher with the appropriate [http://fedoraproject.org/wiki/EPEL Fedora EPEL] yum repo installed
 
 You may use Fedora on bare metal or in a VM.
 
@@ -39,18 +39,18 @@ Now build the RPM:
 then
  ./buildrpm.sh
 
-When complete you will have a StratoSource-''VERSION''-noarch.rpm
+When complete you will have a stratosource-''VERSION''-noarch.rpm
 Follow instructions in the next section to continue.
 
 ====From RPM (Suggested)====
 
 With the StratoSource RPM you either [https://github.com/StratoSource/StratoSource/tree/master/latest start here], click on the latest RPM and click on the "raw" link to download the binary (or pass the URL into yum):
 
- sudo yum install StratoSource-VERSION-noarch.rpm
+ sudo yum install stratosource-VERSION-noarch.rpm
 
 or (make sure you have the raw in the URL)
 
- sudo yum install https://github.com/StratoSource/StratoSource/raw/master/latest/stratosource-VERSION-noarch.rpm
+ sudo yum install https://github.com/Stratosource/StratoSource/raw/master/latest/stratosource-VERSION-noarch.rpm
 
 * '''PLEASE NOTE''' - If you don't use yum but rather rpm -i, dependencies will not get fetched.
 * More here about [[what the rpm installation script does]]
@@ -64,6 +64,8 @@ You have allow port 80 to be browsable through the firewall. Alternatively if th
  sudo service iptables save
 then
  sudo service iptables stop
+
+Alternately if ``iptables`` doesn't work try ``firewalld``.
 
 Test your installation by opening a browser to ''http://localhost'' or the ''http://machine_name''.  You should see the StratoSource main menu page.
 
