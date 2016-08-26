@@ -21,7 +21,7 @@ Strato'''Source''' is made up of 3 major subsystems:
 
 # CRON jobs that snapshot your Force.com instances
 #* Each job runs on some regular interval
-#* Snapshots are checked into a [http://git-scm.com/ GIT] Repository. This repo is NOT intended to be commited to by anything other than Stratosource and doing so will break change detection.
+#* Snapshots are checked into a [http://git-scm.com/ GIT] Repository. This repo is NOT intended to be commited to by anything other than Stratosource and doing so will break change detection. See Best Practices.
 # A change detection subsystem
 #* Runs after each backup
 #* Calculates what has changed since the last snapshot
