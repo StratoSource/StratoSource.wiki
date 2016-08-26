@@ -16,5 +16,5 @@ Please visit any of the following sections
 ** [https://github.com/StratoSource/StratoSource/wiki/Installation-instructions#wiki-Installing_the_RPM Installing StratoSource]
 ** [https://github.com/StratoSource/StratoSource/wiki/Installation-instructions#wiki-Setup_a_Forcecom_instance Setup a Force.com® instance]
 ** [https://github.com/StratoSource/StratoSource/wiki/Installation-instructions#wiki-Setup_Rally_integration Setup Rally® integration]
-* [[Feature Road Map]]
+* [[Best Practices]]
 * [[How can I contribute?]]
