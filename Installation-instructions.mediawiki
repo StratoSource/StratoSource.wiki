@@ -1,22 +1,13 @@
 ==Operating System Prerequisites==
 
-StratoSource has been developed on Fedora Linux and is tested on Fedora Linux & Red Hat Enterprise Linux (RHEL).  The current distribution requires:
+StratoSource has been developed on Fedora Linux and is tested on Fedora, CentOS, & Red Hat Enterprise Linux (RHEL).  The current distribution requires:
 
 * Fedora 24 or higher
-* RHELCentOs 7 or higher with the appropriate [http://fedoraproject.org/wiki/EPEL Fedora EPEL] yum repo installed
-
-You may use Fedora on bare metal or in a VM.
-
-We recommend that you disable SELinux on the machine by editing
- /etc/selinux/config
-and setting
- SELINUX=disabled
-
-You will need to reboot for it to take effect. Alternatively you can setup permissions to any files that cause you issues from a permissions standpoint.
+* RHEL/CentOS 7 or higher with the appropriate [http://fedoraproject.org/wiki/EPEL Fedora EPEL] yum repo installed
 
 Recommended minimum configuration:
-* 2 Gigs memory
-* 40 Gigs available disk space
+* 2G memory, 4G ideally
+* 20G available disk space
 * Dual Core or better
 
 ==Installing the RPM==
@@ -25,7 +16,6 @@ Recommended minimum configuration:
 
 * These instructions assume an intermediate level of Linux shell and administrative knowledge.
 * Please read instructions careful and don't just copy and paste commands, many of the commands need to be customized to match your environment.
-
 
 ====From Source (Optional)====
 
@@ -39,56 +29,36 @@ Now build the RPM:
 then
  ./buildrpm.sh
 
-When complete you will have a stratosource-''VERSION''-noarch.rpm
+When complete you will have a stratosource-''VERSION''-noarch.rpm under ''latest/''.
 Follow instructions in the next section to continue.
 
 ====From RPM (Suggested)====
 
 With the StratoSource RPM you either [https://github.com/StratoSource/StratoSource/tree/master/latest start here], click on the latest RPM and click on the "raw" link to download the binary (or pass the URL into yum):
+Copy the RPM to your new host or VM.
 
- sudo yum install stratosource-VERSION-noarch.rpm
+ sudo yum install latest/stratosource-VERSION-noarch.rpm
 
 or (make sure you have the raw in the URL)
 
  sudo yum install https://github.com/Stratosource/StratoSource/raw/master/latest/stratosource-VERSION-noarch.rpm
 
-* '''PLEASE NOTE''' - If you don't use yum but rather rpm -i, dependencies will not get fetched.
+* '''NOTE''' - If yum isn't available use the newer dnf tool.
 * More here about [[what the rpm installation script does]]
 
 ====Installation Location and Post Install Setup====
 
 StratoSource will now be installed under ''/usr/django''
 
-You have allow port 80 to be browsable through the firewall. Alternatively if the machine is in a secure network, simply disable the firewall with
-
- sudo service iptables save
-then
- sudo service iptables stop
-
-Alternately if ``iptables`` doesn't work try ``firewalld``.
-
-Test your installation by opening a browser to ''http://localhost'' or the ''http://machine_name''.  You should see the StratoSource main menu page.
-
-==Setting up the Database==
-
-To configure the MySQL database the '''first time''', run:
-
- /usr/django/resources/mysqlsetup.sh
-
-This will setup the base accounts and tables necessary for StratoSource to operate.  
-
-'''PLEASE NOTE''' - ''Do not run this script again on the same database''.
-
-The script creates a ''stratosource'' user with a simple password, which is used exclusively by StratoSource.  You are free to use the database instance for other tools, testing, etc. but please do not change the ''stratosource'' user privileges or ''stratosource.*'' tables.
+Test your installation by opening a browser to ''http://localhost'' or the ''http://machine_ip''.  You should see the StratoSource main menu page.
 
 ==Security==
 
-The default installation of StratoSource by the RPM installer and database setup script are not to be interpreted as anything near secure.  Any security required by your team or organization is your responsibility.  These items include:
+The default installation of StratoSource by the RPM installer not to be interpreted as anything near secure.  Any security required by your team or organization is your responsibility.  These items include:
 
 * Web access.  By default web traffic is accepted from any source
-* Database lockdown.  Since '''yum''' will install a MySQL database if required it will be insecure by default.  This means the MySQL '''''root user will not have a password'''''.  This is necessary for the initial database setup, but afterwards you are free to set a ''root'' password and administer as needed
-* Authentication.  There is no default authentication, so anybody with access to the URL is allowed in.  However, Kerberos is supported.  See the Kerberos section for details
-
+* Database lockdown.  Since '''yum''' will install a MySQL database it will be insecure by default.  This means the MySQL '''''root user will not have a password'''''.  This is necessary for the initial database setup, but afterwards you are free to set a ''root'' password and administer as needed
+* Authentication.  There is no default authentication, so anybody with access to the URL is allowed in.
 
 ==Setup a Force.com® instance==
 
@@ -96,18 +66,10 @@ The default installation of StratoSource by the RPM installer and database setup
 
 Once all of the other configuration is done, you are now ready to setup your Force.com instances to backup. Out of the box, StratoSource creates a folder at ''/var/sfrepo/'' that is used as the base directory for all of your stored repositories. We will assume from here on that you are using that default location.
 
-Select your repo name. We suggest you name your repo, it's branch name and it's location the same, although it is not required. 
-
 ''' PLEASE NOTE '''
 
 * Names are case sensitive as they correspond to locations on a Linux file-system as well as objects in GIT
 * For the ''examples'' below we will use '''fte''' for "Functional Test Environment"
-
-Now that you have a name, we need to create the empty git repository to be used to store the Force.com Meta Data and source. From a command line terminal on the machine, run (via sudo or as root):
-
- /usr/django/resources/createrepo.sh fte
-
-The script will create the empty git repository and do an initial commit in order to create the appropriate branch. It will add a code directory under it that contains the git repo.
 
 Next, we need to go setup StratoSource to use the repo:
 
@@ -116,21 +78,15 @@ Next, we need to go setup StratoSource to use the repo:
 # Click on ''Add'' under the ''Repositories'' Heading
 # Enter a 'Name'
 #* In our example 'fte'
-# Enter a path
-#* In our example it is '/var/sfrepo/fte/code'
 # Save
 
 You now have a repository setup and ready to use. Proceed to the "Creating a Branch" section below.
 
-
 ===Creating a Branch===
-
 
 ====Prerequisites====
 
-* A force.com username and password with permissions for API access
-* A setup git repo on your StratoSource (ex: ''/var/sfrepo/fte'')
-
+* A force.com username, password and authentication token with permissions for API access
 
 ====Procedure====
 
@@ -141,19 +97,13 @@ Continuing our ''fte'' example from "Create a Repo":
 # Click on ''Add'' under the ''Branches'' Heading
 # Select the appropriate repo
 #* From our example ''fte''
-#* '''PLEASE NOTE''' - Because some environments can take a long time to retrieve, we don't recommend sharing ''Repos'' across Branches even though the system can handle it. If you choose to share repositories please do so at your own risk.
-# Enter the branch name - must match the name of the branch you setup in your repo
+# Enter the branch name, a single word that represents the code/config you are managing (ie. poc, fte, qa, prod).
 # Select Sandbox or Production environment
-# Enter your Force.com username & password
-#* If your StratoSource system is NOT in the approved list to access to your environment, enter the API key to login. You should get this in your email after the API users password is reset. If in doubt, enter it, it will not break anything if you have it.
-# Choose what to back up - in most cases, select everything
-#* '''PLEASE NOTE''' - selecting everything will take significantly longer in a full environment
-# Setup how often you want to backup your environment
-#* Most often is hourly, but you can also set it up as every couple of hours or days
+# Enter your Force.com username, password and authentication token.
+# Choose which config assets to back up. Start small, like objects & fields, and work up as needed.
+# On the Code tab, setup how often you want to backup your code assets. Do not overlap by more than 10 minutes with any other schedule.
+# On the Config tab, setup how often you want to backup your config assets. Do not overlap by more than 10 minutes with any other schedule.
 # Click Save
-
-Under perfect conditions, your environment will now start backing up on the interval you selected. If you want to double check your configuration, you can manually run it (see below).
-
 
 ===Manually Snapshot an Environment to Test Configuration===
 
