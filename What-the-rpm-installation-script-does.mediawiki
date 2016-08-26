@@ -2,7 +2,8 @@ When you install the RPM, the following happens for you:
 
 # Install all missing dependencies (see ''specs/stratosource.spec.template'' for list)
 # Configure apache for [https://www.djangoproject.com/ Django] by appending to ''/etc/httpd/conf/httpd.conf''
-# Create an optimized ''my.cnf'' in /etc for [http://www.mysql.com/ MySQL] performance
 # Create ''memcached'' in ''/etc/sysconfig'' to configure the [http://memcached.org/ caching service]
 # Create ''django.wsgi'' in ''/usr/django'' for the native Apache/Python gateway
-# Restart the memcached, httpd, and mysqld services
+# For new installations, create and configure a MySQL database called ''stratosource''.
+# Disable SELinux
+# Disable firewalld
