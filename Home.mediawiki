@@ -1,5 +1,7 @@
 Welcome to the StratusSource wiki!
 
+StratoSource is being relaunched after a long haitus.  During this time is has actively been in use by multiple teams but updates and fixes have been slow.  Previously installation was very manual and problematic.  A great deal of effort has been put in to simplifying installation and use.
+
 Please visit any of the following sections
 
 * [[What is StratoSource?]]
