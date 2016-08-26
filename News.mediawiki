@@ -1,3 +1,6 @@
+=== Testing for v2 release in progress ===
+Heavy testing is under way for Fedora and CentOS builds.  This is includes full, clean redeployments when bugs are fixed to ensure a smooth initial installation.  I should be done by middle of next week (Aug 31st 2016).
+
 === Forthcoming Improvements ===
 * Source upgrade to support latest version of Django.
 * RPM installation now supports MariaDB.
