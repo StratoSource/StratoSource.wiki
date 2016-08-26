@@ -1,24 +1,19 @@
-==Presentation and Demo==
-
-* [http://www.youtube.com/watch?v=PbCA-DX5k38 Watch our Dreamforce 2012 Session and Demo about StratoSource]
-* [http://www.youtube.com/watch?v=c4C2Jy-74sU Watch our Dreamforce 2011 Session on GIT featuring StratoSource]
 
 ==What does it do?==
 
-Strato'''Source''' is a backup and change tracking tool for Force.com Projects. It is designed to help fill the void in Cloud based development environments where multiple people are working in close proximity. It:
+Strato'''Source''' is a backup and change tracking tool for Force.com Projects. It is designed to help fill the void in cloud-based development environments where multiple people are working in close proximity. It:
 
 * Backs up the environment configuration
 * Tracks what changed
-** Intelligent tracking "understands" [http://www.force.com/ Force.com] XML files and correctly identifies fields, classes, triggers etc. as created, updated and deleted
+** Intelligent tracking "understands" [http://www.force.com/ Force.com] XML files and correctly identifies objects, fields, labels, classes, triggers etc. as created or updated
 ** Presents it in an easily readable human-friendly list
 * Imports development stories from [http://www.RallyDev.com Rally] or [http://www.agilezen.com AgileZen] (optional)
 * Allows a development team to tag and track which changes go with which stories
 ** Stories can be combined to form releases
-** Releases has an area to add notes or instructions
-** A single link is sent around with the full Manifest of what any given release includes
+** Releases has an area to add notes or manual instructions
+** The manifest view shows a list of all tracked Salesforce assets for the release.
 
 [[How does StratoSource compare to normal Source Control Workflows?]]
-
 
 ==How does it work?==
 
@@ -38,7 +33,6 @@ Strato'''Source''' is made up of 3 major subsystems:
 
 ===Strato'''Source''' Architecture===
 [[images/StratoSourceArch.png|frame]]
-
 
 ==Who is this for?==
 
