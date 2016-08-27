@@ -4,6 +4,7 @@ Heavy testing is under way for Fedora and CentOS builds.  This is includes full,
 === Forthcoming Improvements ===
 * Source upgrade to support latest version of Django.
 * RPM installation now supports MariaDB.
+* Cleaner management of log and zip files in /tmp.  No more buildup of cruft!
 * Experimental setup wizard.  SS will check your database when you load the home page and offer to setup for you if starting clean. This is helpful when you want to host your database on another machine.
 * Source changes and included Dockerfile to build and run Apache and Stratosource in a container, mapped to your filesystem and database server of choice.
 * UI refresh. Same content, updated look based on Bootstrap3.
