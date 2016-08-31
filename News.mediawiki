@@ -1,3 +1,6 @@
+=== Release v2 Available ===
+After several months of part-time hacking, improving, and updating it is finally here. As mentioned before, I was unable to keep backward compatibility with existing installations due to the complex nature of data model changes.  But going forward we now support Django's database migration strategy which will allow for a smooth upgrade path as changes are made and features added.
+
 === Testing for v2 release in progress ===
 Heavy testing is under way for Fedora and CentOS builds.  This is includes full, clean redeployments when bugs are fixed to ensure a smooth initial installation.  I should be done by middle of next week (Aug 31st 2016).
 
