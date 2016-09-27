@@ -1,3 +1,13 @@
+=== Release 2.1.2 Available ===
+The September updates are merged to master and available. Changes include:
+* Converted email template downloading to by-folder only instead of defaulting to all, which was blowing up memory due to size.
+* Added new configuration types: GlobalPicklist and ConnectedApp
+* Corrected rpm installation script to properly do upgrades after initial install.
+* Removed "salesforce pod" from branch configuration as it was overkill.
+* Added @todo scanning and display on the Unreleased page.
+* Continued work on deployments.
+* Various small bugs fixed and UI elements tweaked.
+
 === Release v2 Available ===
 After several months of part-time hacking, improving, and updating it is finally here. As mentioned before, I was unable to keep backward compatibility with existing installations due to the complex nature of data model changes.  But going forward we now support Django's database migration strategy which will allow for a smooth upgrade path as changes are made and features added.
 
