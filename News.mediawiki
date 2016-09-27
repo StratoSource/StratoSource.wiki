@@ -6,6 +6,7 @@ The September updates are merged to master and available. Changes include:
 * Removed "salesforce pod" from branch configuration as it was overkill.
 * Added @todo scanning and display on the Unreleased page.
 * Continued work on deployments.
+* Changes to diff analysis that avoid using git reset, which was proving to be too dangerous.
 * Various small bugs fixed and UI elements tweaked.
 
 === Release v2 Available ===
